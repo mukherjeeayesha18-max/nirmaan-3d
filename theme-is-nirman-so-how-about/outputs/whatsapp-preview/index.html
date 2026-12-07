@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07120f">
+  <meta name="description" content="MES 2027 Nirmaan — ten years of building ideas into an ecosystem. The 10th Manipal Entrepreneurship Summit by E-Cell MIT Manipal.">
+  <title>Nirmaan — MES 2027 | E-Cell MIT Manipal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <style>
+    :root{--night:#1E230F;--pine:#1E230F;--green:#87875A;--moss:#87875A;--linen:#F5F0E1;--muted:#c6bda9;--gold:#c8a56b;--gold2:#f1dcb0;--rust:#963232;--sepia:#2D0000;--sanguine:#963232;--line:rgba(245,240,225,.17);--serif:'Fraunces',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--mono:'DM Mono',monospace;--content:1240px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--night);color:var(--linen);font-family:var(--sans);font-size:15px;line-height:1.55;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}::selection{background:var(--gold);color:var(--night)}
+    .grain{position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.1;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.19'/%3E%3C/svg%3E")}
+    .site-nav{position:fixed;z-index:30;top:18px;left:50%;transform:translateX(-50%);width:min(calc(100% - 48px),var(--content));display:flex;align-items:center;justify-content:space-between;padding:10px 14px 10px 20px;border:1px solid rgba(255,255,255,.12);border-radius:999px;background:rgba(9,24,20,.72);backdrop-filter:blur(18px);box-shadow:0 12px 46px rgba(0,0,0,.18)}
+    .brand{display:flex;align-items:center;gap:12px;white-space:nowrap}.brand-mark{width:31px;height:31px;display:grid;place-items:center;border:1px solid rgba(212,173,104,.65);border-radius:50%;color:var(--gold);font-family:var(--serif);font-size:17px}.brand-name{font-size:11px;font-weight:700;letter-spacing:.17em}.brand-name span{color:var(--gold);font-weight:500}.edition-chip{font:10px var(--mono);letter-spacing:.04em;color:var(--gold2);border:1px solid rgba(212,173,104,.32);border-radius:99px;padding:5px 9px}.nav-links{display:flex;align-items:center;gap:24px;color:rgba(244,239,228,.76);font-size:12px}.nav-links a{transition:color .2s}.nav-links a:hover{color:var(--gold2)}.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid rgba(212,173,104,.6);border-radius:99px;padding:11px 17px;color:var(--gold2);font-size:12px;transition:background .25s,color .25s,transform .25s;white-space:nowrap}.nav-cta:hover,.button:hover{background:var(--gold);color:var(--night);transform:translateY(-2px)}.menu-toggle{display:none;border:0;background:none;color:var(--linen);font-size:22px;padding:8px}
+    .eyebrow{display:flex;align-items:center;gap:10px;color:var(--gold);font:10px var(--mono);letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";height:1px;width:24px;background:var(--gold);opacity:.8}.display{font:400 clamp(42px,6vw,82px)/.98 var(--serif);letter-spacing:-.045em}.section-title{font:400 clamp(39px,5vw,68px)/1.03 var(--serif);letter-spacing:-.04em;margin:17px 0 16px}.section-intro{color:var(--muted);max-width:560px;font-size:15px;line-height:1.75}.section-wrap{width:min(calc(100% - 48px),var(--content));margin:0 auto}.section{position:relative;padding:116px 0}.hairline{height:1px;background:linear-gradient(90deg,transparent,rgba(212,173,104,.34),transparent)}
+    /* The sticky prologue: one continuous 3D scene moves from soil to canopy. */
+    .growth-story{height:250vh;position:relative;background:radial-gradient(ellipse at 75% 23%,rgba(1,121,111,.22),transparent 42%),radial-gradient(ellipse at 15% 68%,rgba(112,66,20,.12),transparent 38%),linear-gradient(180deg,#091915 0%,#07120f 50%,#091713 100%)}.growth-sticky{height:100svh;min-height:620px;position:sticky;top:0;overflow:hidden;isolation:isolate}.growth-sticky:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,18,15,.76) 0%,rgba(7,18,15,.58) 28%,rgba(7,18,15,.14) 63%,rgba(7,18,15,.03)),radial-gradient(ellipse at 68% 38%,rgba(1,121,111,.17),transparent 50%);z-index:-1}.growth-sticky:after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(0deg,rgba(7,18,15,.66),transparent);pointer-events:none;z-index:1}.cityline{position:absolute;inset:auto 0 7%;height:21%;z-index:-1;opacity:.52;background:linear-gradient(0deg,rgba(7,15,13,.9),transparent 82%)}.cityline:before{content:"";position:absolute;inset:9% 0 0;background:linear-gradient(90deg,transparent 0 2%,#0c1915 2% 6%,transparent 6% 9%,#0e1c17 9% 15%,transparent 15% 17%,#0c1814 17% 24%,transparent 24% 29%,#101e18 29% 34%,transparent 34% 38%,#0c1915 38% 43%,transparent 43% 47%,#11201a 47% 54%,transparent 54% 61%,#0b1814 61% 67%,transparent 67% 71%,#102019 71% 77%,transparent 77% 83%,#0b1914 83% 89%,transparent 89% 94%,#101d18 94%);clip-path:polygon(0 47%,4% 47%,4% 27%,7% 27%,7% 50%,11% 50%,11% 15%,13% 15%,13% 48%,17% 48%,17% 32%,20% 32%,20% 51%,25% 51%,25% 8%,28% 8%,28% 54%,31% 54%,31% 28%,35% 28%,35% 56%,39% 56%,39% 13%,42% 13%,42% 50%,46% 50%,46% 34%,49% 34%,49% 55%,55% 55%,55% 20%,58% 20%,58% 49%,62% 49%,62% 39%,66% 39%,66% 53%,70% 53%,70% 11%,73% 11%,73% 54%,77% 54%,77% 25%,81% 25%,81% 54%,86% 54%,86% 33%,90% 33%,90% 50%,94% 50%,94% 18%,97% 18%,97% 51%,100% 51%,100% 100%,0 100%)}
+    #treeCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;display:block;touch-action:pan-y;cursor:grab}#treeCanvas:active{cursor:grabbing}.story-copy{position:absolute;z-index:2;left:max(6.5vw,calc((100vw - var(--content))/2));top:26%;width:min(43vw,510px);pointer-events:none}.story-copy .edition-line{font:11px var(--mono);letter-spacing:.12em;color:var(--gold2);margin:0 0 20px}.story-copy h1{font:400 clamp(50px,6.8vw,94px)/.91 var(--serif);letter-spacing:-.05em;margin:0;max-width:570px}.story-copy h1 em{font-weight:400;color:var(--gold2)}.story-copy .dek{color:rgba(244,239,228,.74);font-size:15px;line-height:1.8;max-width:380px;margin:24px 0 28px}.story-actions{display:flex;align-items:center;gap:20px;pointer-events:auto}.text-link{font-size:12px;color:rgba(244,239,228,.8);display:flex;align-items:center;gap:8px}.text-link span{color:var(--gold)}.scene-counter{margin-top:65px;display:flex;align-items:center;gap:13px;color:rgba(244,239,228,.47);font:10px var(--mono);letter-spacing:.12em}.scene-counter strong{color:var(--gold);font-weight:400}.scene-progress{width:106px;height:1px;background:rgba(244,239,228,.2);position:relative}.scene-progress i{position:absolute;left:0;top:0;height:1px;width:25%;background:var(--gold);transition:width .2s}.scroll-cue{position:absolute;z-index:3;right:max(5vw,calc((100vw - var(--content))/2));bottom:7%;display:flex;align-items:center;gap:12px;color:rgba(244,239,228,.62);font:9px var(--mono);letter-spacing:.17em;writing-mode:vertical-rl}.scroll-cue:after{content:"";height:47px;width:1px;background:linear-gradient(var(--gold),transparent)}.scene-tag{position:absolute;z-index:3;right:16%;top:34%;border:1px solid rgba(212,173,104,.35);border-radius:99px;background:rgba(7,18,15,.5);padding:8px 12px;color:var(--gold2);font:9px var(--mono);letter-spacing:.1em;backdrop-filter:blur(8px);opacity:0;transform:translateY(8px);transition:.5s}.growth-sticky[data-stage="3"] .scene-tag{opacity:1;transform:none}.scene-tag.tag2{right:10%;top:56%}.scene-tag.tag3{right:34%;top:20%}
+    .branch-nav{position:absolute;inset:0;z-index:4;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s}.growth-sticky[data-stage="3"] .branch-nav{opacity:1;visibility:visible}.branch-link{position:absolute;display:flex;align-items:center;gap:7px;padding:6px 10px 6px 7px;border:1px solid rgba(212,173,104,.48);border-radius:99px;background:rgba(7,18,15,.86);backdrop-filter:blur(9px);box-shadow:0 6px 20px rgba(0,0,0,.28);color:#f4efe4;font:9px var(--mono);letter-spacing:.07em;white-space:nowrap;pointer-events:auto;transform:translate(-50%,-50%);transition:background .2s,border-color .2s,transform .2s}.branch-link:hover,.branch-link:focus-visible{background:rgba(1,121,111,.92);border-color:var(--gold2);transform:translate(-50%,-50%) scale(1.06);outline:none}.branch-link i{display:block;width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px rgba(212,173,104,.75)}.branch-hint{position:absolute;right:30px;bottom:28px;z-index:4;color:rgba(244,239,228,.53);font:9px var(--mono);letter-spacing:.1em;opacity:0;transition:opacity .5s}.growth-sticky[data-stage="3"] .branch-hint{opacity:1}
+    .growth-guide{position:fixed;z-index:26;top:50%;right:max(16px,calc((100vw - var(--content))/2 + 12px));width:142px;padding:15px 14px;border:1px solid rgba(212,173,104,.24);border-radius:12px;background:rgba(7,18,15,.84);backdrop-filter:blur(16px);box-shadow:0 14px 40px rgba(0,0,0,.24);opacity:0;visibility:hidden;transform:translate(12px,-50%);transition:opacity .35s,transform .35s,visibility .35s}.growth-guide.visible{opacity:1;visibility:visible;transform:translate(0,-50%)}.guide-head{display:flex;align-items:center;justify-content:space-between;color:var(--gold);font:8px var(--mono);letter-spacing:.13em}.guide-current{min-height:34px;margin:9px 0 13px;color:rgba(244,239,228,.74);font:13px/1.4 var(--serif)}.guide-steps{position:relative;display:flex;flex-direction:column;justify-content:space-between;height:155px}.guide-steps:before,.guide-steps:after{content:"";position:absolute;left:4px;top:7px;width:1px;height:calc(100% - 14px)}.guide-steps:before{background:rgba(244,239,228,.17)}.guide-steps:after{height:calc(100% - 14px);transform:scaleY(var(--guide-scale,0));transform-origin:top left;background:var(--gold);box-shadow:0 0 8px rgba(212,173,104,.6)}.guide-step{position:relative;display:flex;align-items:center;gap:10px;min-height:17px;color:rgba(244,239,228,.45);font:9px var(--mono);letter-spacing:.04em;transition:color .25s}.guide-node{position:relative;z-index:1;width:9px;height:9px;flex:0 0 9px;border:1px solid rgba(212,173,104,.5);border-radius:50%;background:#0a1713;transition:background .25s,box-shadow .25s,border-color .25s}.guide-step.is-complete,.guide-step[aria-current="step"]{color:var(--linen)}.guide-step.is-complete .guide-node,.guide-step[aria-current="step"] .guide-node{border-color:var(--gold);background:var(--gold)}.guide-step[aria-current="step"] .guide-node{box-shadow:0 0 12px rgba(212,173,104,.65)}.guide-step:hover{color:var(--gold2)}
+    .chapter{position:absolute;inset:0;z-index:2;display:flex;align-items:flex-end;justify-content:flex-end;padding:0 11% 13% 0;opacity:0;transition:opacity .35s;pointer-events:none}.chapter-card{border-left:1px solid rgba(212,173,104,.55);padding-left:18px;max-width:240px;color:var(--muted);font-size:12px}.chapter-card b{display:block;color:var(--gold2);font:20px var(--serif);margin-bottom:5px}.growth-sticky[data-stage="1"] .chapter-one,.growth-sticky[data-stage="2"] .chapter-two,.growth-sticky[data-stage="3"] .chapter-three{opacity:1}
+    /* Introductory chapter and metrics */
+    .decade{padding:94px 0 100px;background:linear-gradient(180deg,#091713,#0b1c17)}.decade-top{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:53px}.decade-top .section-intro{max-width:360px}.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.stat{padding:28px 22px 28px 0;border-right:1px solid var(--line)}.stat:not(:first-child){padding-left:24px}.stat:last-child{border:0}.stat strong{display:block;font:400 clamp(34px,4.2vw,54px)/1 var(--serif);color:var(--gold2);letter-spacing:-.04em}.stat span{display:block;color:var(--muted);font-size:12px;margin-top:10px;max-width:160px}
+    .anniversary-lab{display:grid;grid-template-columns:290px 1fr;align-items:center;gap:44px;margin-top:54px;padding:30px;border:1px solid rgba(212,173,104,.23);background:radial-gradient(ellipse at 20% 50%,rgba(1,121,111,.2),transparent 48%),linear-gradient(135deg,rgba(255,255,255,.035),rgba(255,255,255,.008))}.edition-wheel{position:relative;width:250px;height:250px;margin:auto;border:1px solid rgba(212,173,104,.24);border-radius:50%;background:radial-gradient(circle,rgba(212,173,104,.07),transparent 57%)}.edition-wheel:before,.edition-wheel:after{content:"";position:absolute;inset:15px;border:1px solid rgba(212,173,104,.15);border-radius:50%}.edition-wheel:after{inset:35px;border-style:dashed;opacity:.6}.wheel-core{position:absolute;inset:70px;z-index:1;display:flex;align-items:center;justify-content:center;flex-direction:column;border:1px solid rgba(212,173,104,.52);border-radius:50%;background:radial-gradient(circle at 35% 30%,#173b30,#07120f 72%);box-shadow:0 0 35px rgba(1,121,111,.22),inset 0 0 20px rgba(212,173,104,.08)}.wheel-core small{color:var(--gold);font:8px var(--mono);letter-spacing:.14em}.wheel-core strong{color:var(--gold2);font:400 35px/.95 var(--serif);margin:4px}.edition-ring{position:absolute;z-index:2;width:30px;height:30px;padding:0;border:1px solid rgba(212,173,104,.5);border-radius:50%;background:#0a1713;color:var(--muted);font:8px var(--mono);cursor:pointer;transform:translate(-50%,-50%);transition:background .25s,color .25s,box-shadow .25s,scale .25s}.edition-ring:hover,.edition-ring:focus-visible{border-color:var(--gold2);color:var(--gold2);outline:none;scale:1.12}.edition-ring[aria-pressed="true"]{background:var(--gold);border-color:var(--gold2);color:var(--night);box-shadow:0 0 18px rgba(212,173,104,.6)}.edition-ring[data-edition="10"]{width:36px;height:36px;color:var(--gold2);border-color:var(--gold);animation:edition-glow 2.8s ease-in-out infinite}.edition-ring[data-edition="10"][aria-pressed="true"]{color:var(--night)}@keyframes edition-glow{0%,100%{box-shadow:0 0 5px rgba(212,173,104,.15)}50%{box-shadow:0 0 20px rgba(212,173,104,.65)}}.anniversary-copy .eyebrow{margin-bottom:12px}.anniversary-copy h3{font:400 clamp(28px,3vw,40px)/1.07 var(--serif);margin:0 0 10px}.anniversary-copy>p{max-width:520px;color:var(--muted);font-size:13px;line-height:1.7;margin:0 0 21px}.edition-caption{font:10px var(--mono)!important;color:var(--gold2)!important;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px!important}
+    /* Vision cards */
+    .vision{background:radial-gradient(ellipse at 50% 50%,rgba(16,55,43,.27),transparent 66%);overflow:hidden}.vision:before{content:"";position:absolute;width:500px;height:500px;left:-300px;top:15%;border:1px solid rgba(212,173,104,.08);border-radius:50%;box-shadow:0 0 0 60px rgba(212,173,104,.025),0 0 0 120px rgba(212,173,104,.02)}.vision-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:50px}.vision-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.pillar{position:relative;min-height:310px;padding:25px;border:1px solid rgba(244,239,228,.12);border-radius:5px;background:linear-gradient(145deg,rgba(255,255,255,.052),rgba(255,255,255,.01));overflow:hidden;transition:transform .35s,border-color .35s}.pillar:hover{transform:translateY(-7px);border-color:rgba(212,173,104,.42)}.pillar:after{content:"";position:absolute;right:-47px;bottom:-87px;width:220px;height:220px;border-radius:50%;border:1px solid rgba(212,173,104,.19);box-shadow:0 0 0 21px rgba(212,173,104,.025),0 0 0 45px rgba(212,173,104,.018)}.pillar-number{font:10px var(--mono);color:var(--gold);letter-spacing:.15em}.pillar-icon{position:absolute;right:24px;top:22px;width:72px;height:72px;opacity:.65}.pillar h3{font:400 32px var(--serif);margin:68px 0 8px}.pillar p{max-width:250px;color:var(--muted);font-size:13px;line-height:1.75}.pillar .pillar-tag{position:absolute;bottom:22px;left:25px;color:rgba(212,173,104,.7);font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+    /* Archive speakers, with real event photography from the referenced MES site. */
+    .voices{background:#091511}.voices-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:40px;gap:30px}.speaker-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.speaker{position:relative;min-height:340px;overflow:hidden;border-radius:4px;background:#15231d}.speaker img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;filter:saturate(.76);transition:transform .65s,filter .65s}.speaker:hover img{transform:scale(1.05);filter:saturate(.95)}.speaker:after{content:"";position:absolute;inset:20% 0 0;background:linear-gradient(0deg,rgba(4,12,9,.96),rgba(4,12,9,.52) 40%,transparent)}.speaker-copy{position:absolute;z-index:1;left:16px;right:16px;bottom:17px}.speaker-copy span{font:9px var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--gold2)}.speaker-copy h3{font:400 22px/1.15 var(--serif);margin:7px 0 3px}.speaker-copy p{font-size:11px;color:rgba(244,239,228,.68);margin:0}.archive-note{margin-top:18px;font-size:11px;color:rgba(244,239,228,.46)}
+    /* Events catalog */
+    .events{background:linear-gradient(180deg,#0b1c17,#0a1713)}.events-head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:30px;gap:30px}.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:22px}.filter{padding:8px 13px;color:var(--muted);border:1px solid var(--line);border-radius:99px;background:transparent;font:10px var(--mono);cursor:pointer;transition:.2s}.filter:hover,.filter.active{background:rgba(212,173,104,.12);color:var(--gold2);border-color:rgba(212,173,104,.5)}.event-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.event-card{min-height:205px;border:1px solid var(--line);padding:20px;position:relative;background:linear-gradient(145deg,rgba(255,255,255,.035),transparent);transition:border-color .25s,transform .25s}.event-card:hover{border-color:rgba(212,173,104,.42);transform:translateY(-3px)}.event-card[hidden]{display:none}.event-card .event-meta{display:flex;justify-content:space-between;align-items:center;color:var(--gold);font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase}.event-card h3{font:400 23px var(--serif);margin:28px 0 6px}.event-card p{color:var(--muted);font-size:12px;line-height:1.65;max-width:320px;margin:0}.event-arrow{position:absolute;right:19px;bottom:18px;color:var(--gold);font-size:17px}
+    /* Timeline */
+    .timeline{background:#081410}.timeline-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:10%;align-items:start}.timeline-aside{position:sticky;top:130px}.timeline-aside .section-intro{max-width:330px}.timeline-list{border-top:1px solid var(--line)}.timeline-item{display:grid;grid-template-columns:90px 1fr;gap:20px;padding:25px 0;border-bottom:1px solid var(--line)}.timeline-date{font:10px var(--mono);color:var(--gold);letter-spacing:.08em;padding-top:4px}.timeline-item h3{font:400 24px var(--serif);margin:0 0 5px}.timeline-item p{color:var(--muted);font-size:12px;margin:0;max-width:410px}.timeline-item .phase{font:9px var(--mono);color:rgba(244,239,228,.4);letter-spacing:.1em;text-transform:uppercase;margin-top:9px;display:block}
+    /* Pass */
+    .pass-section{background:radial-gradient(ellipse at 76% 47%,rgba(52,88,58,.28),transparent 42%),#0b1914;overflow:hidden}.pass-section:after{content:"";position:absolute;right:-130px;top:4%;width:480px;height:480px;border:1px solid rgba(212,173,104,.08);border-radius:50%;box-shadow:0 0 0 70px rgba(212,173,104,.02),0 0 0 140px rgba(212,173,104,.015);pointer-events:none}.pass-layout{position:relative;z-index:1;display:grid;grid-template-columns:1fr .9fr;align-items:center;gap:9%}.pass-benefits{list-style:none;padding:0;margin:30px 0}.pass-benefits li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);color:rgba(244,239,228,.78);font-size:13px}.pass-benefits li:before{content:"✳";color:var(--gold);font-size:12px}.pass-card-wrap{perspective:1100px;display:flex;justify-content:center;padding:30px 0}.pass-card{position:relative;width:min(100%,410px);aspect-ratio:1.57/1;padding:27px 28px;border:1px solid rgba(239,211,155,.62);border-radius:13px;color:#211a0f;overflow:hidden;transform-style:preserve-3d;transition:transform .15s ease-out;box-shadow:0 30px 90px rgba(0,0,0,.4),inset 0 0 35px rgba(255,255,255,.17);background:radial-gradient(ellipse at 80% 10%,rgba(255,255,255,.55),transparent 31%),linear-gradient(128deg,#ad8247 0%,#f0d89e 26%,#a67b40 48%,#e5c37e 74%,#8e6636 100%)}.pass-card:before{content:"";position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 41%,rgba(255,255,255,.5) 48%,transparent 55%);transform:translateX(-100%) rotate(10deg);transition:transform .8s}.pass-card:hover:before{transform:translateX(100%) rotate(10deg)}.pass-card:after{content:"";position:absolute;inset:9px;border:1px solid rgba(53,37,16,.27);border-radius:8px;pointer-events:none}.pass-top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}.pass-wordmark{font:10px var(--mono);letter-spacing:.16em}.crest{width:43px;height:43px;border:1px solid rgba(53,37,16,.52);border-radius:50%;display:grid;place-items:center;font:19px var(--serif)}.pass-label{position:relative;z-index:1;margin-top:20px;font:9px var(--mono);letter-spacing:.16em;text-transform:uppercase}.pass-title{position:relative;z-index:1;font:400 31px/.98 var(--serif);margin:5px 0}.pass-sub{position:relative;z-index:1;font:10px var(--mono);letter-spacing:.08em}.pass-bottom{position:absolute;left:28px;right:28px;bottom:26px;display:flex;align-items:flex-end;justify-content:space-between;z-index:1}.pass-date{font:9px var(--mono);line-height:1.6}.qr{width:46px;height:46px;background:repeating-conic-gradient(#1b170f 0 25%,transparent 0 50%) 0 0/8px 8px;border:4px solid #f0d89e;outline:1px solid rgba(53,37,16,.55)}.claim-note{font-size:11px;color:rgba(244,239,228,.5);margin-top:10px}
+    /* Sponsors and roots */
+    .roots{padding:65px 0 74px;background:#111c16;border-top:1px solid rgba(212,173,104,.12);border-bottom:1px solid rgba(212,173,104,.12);text-align:center}.roots .eyebrow{justify-content:center}.roots-title{font:400 clamp(26px,3vw,38px) var(--serif);margin:13px 0 8px}.roots-copy{color:var(--muted);font-size:12px;margin:0 0 25px}.root-partners{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.partner-slot{border:1px solid rgba(244,239,228,.14);border-radius:99px;color:rgba(244,239,228,.61);padding:10px 18px;font:9px var(--mono);letter-spacing:.11em;text-transform:uppercase}.partner-slot span{color:var(--gold)}
+    /* FAQs and footer */
+    .faq{background:#091511}.faq-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:10%}.faq-list{border-top:1px solid var(--line)}.faq-item{border-bottom:1px solid var(--line)}.faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0;font:400 19px var(--serif)}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary:after{content:"+";color:var(--gold);font:18px var(--sans);transition:transform .2s}.faq-item[open] summary:after{transform:rotate(45deg)}.faq-item p{color:var(--muted);font-size:12px;line-height:1.75;max-width:560px;padding:0 30px 17px 0;margin:0}.site-footer{background:#060e0c;padding:54px 0 28px}.footer-top{display:flex;align-items:flex-start;justify-content:space-between;gap:40px;padding-bottom:40px}.footer-brand{font:400 34px var(--serif)}.footer-brand span{color:var(--gold)}.footer-copy{font-size:12px;color:var(--muted);max-width:280px}.footer-links{display:flex;gap:18px;flex-wrap:wrap;font-size:11px;color:rgba(244,239,228,.62)}.footer-meta{border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;gap:20px;color:rgba(244,239,228,.4);font:9px var(--mono);letter-spacing:.05em}.back-top{color:var(--gold2)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+    .growth-story{height:340vh}.growth-sticky[data-immersive="true"] .story-copy{opacity:0;transform:translate3d(-24px,-8px,0);transition:opacity .65s,transform .65s}.growth-sticky[data-immersive="true"] .scroll-cue{opacity:.2}.growth-sticky[data-immersive="true"]:after{opacity:.12}.growth-sticky[data-immersive="true"] .branch-hint{opacity:1}
+    @media(max-width:680px){.growth-story{height:290vh}}
+    @media(max-width:900px){.nav-links{gap:13px}.nav-links a{font-size:11px}.edition-chip{display:none}.story-copy{width:48vw;top:28%}.speaker-grid{grid-template-columns:repeat(3,1fr)}.speaker{min-height:300px}.pass-layout{gap:4%}.growth-guide{top:auto;right:12px;bottom:10px;left:12px;width:auto;padding:9px 12px;display:grid;grid-template-columns:minmax(90px,.65fr) 2fr;align-items:center;gap:10px;border-radius:15px;transform:translateY(12px)}.growth-guide.visible{transform:translateY(0)}.guide-current{font:11px/1.2 var(--serif);min-height:0;margin:5px 0 0}.guide-head{font-size:7px}.guide-steps{height:auto;min-height:24px;flex-direction:row;align-items:center}.guide-steps:before,.guide-steps:after{left:4%;top:50%;width:92%;height:1px}.guide-steps:after{width:92%;height:1px;transform:scaleX(var(--guide-scale,0));transform-origin:left center}.guide-step{flex:1;justify-content:center;gap:0;min-height:24px}.guide-node{width:8px;height:8px;flex-basis:8px}.guide-label{display:none}}
+    @media(max-width:680px){html{scroll-padding-top:75px}.site-nav{top:10px;width:calc(100% - 22px);padding:8px 10px 8px 14px}.brand{gap:8px}.brand-name{font-size:10px}.brand-mark{width:28px;height:28px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:53px;left:0;right:0;padding:14px;border:1px solid rgba(255,255,255,.12);border-radius:18px;background:rgba(7,18,15,.96);backdrop-filter:blur(15px);grid-template-columns:repeat(2,1fr);gap:0}.nav-links.open{display:grid}.nav-links a{padding:12px 8px}.nav-cta{padding:9px 12px;font-size:11px}.growth-story{height:230vh}.growth-sticky{min-height:600px}.growth-sticky:before{background:linear-gradient(180deg,rgba(7,18,15,.72),rgba(7,18,15,.28) 55%,rgba(7,18,15,.08))}.story-copy{left:7%;top:17%;width:84%}.story-copy h1{font-size:clamp(50px,15vw,74px);max-width:430px}.story-copy .dek{font-size:13px;max-width:310px;margin:17px 0 20px}.scene-counter{margin-top:37px}.scroll-cue{right:7%;bottom:5%}.scene-tag{right:6%;top:49%;font-size:8px}.scene-tag.tag2{top:61%;right:8%}.scene-tag.tag3{right:15%;top:41%}.branch-link{font-size:8px;gap:5px;padding:5px 7px 5px 6px}.branch-link i{width:6px;height:6px}.branch-hint{right:auto;left:7%;bottom:23px;font-size:8px}.growth-sticky[data-stage="3"] .story-copy{top:12%;width:67%}.growth-sticky[data-stage="3"] .story-copy h1{font-size:clamp(36px,9.8vw,44px)}.growth-sticky[data-stage="3"] .story-copy .dek,.growth-sticky[data-stage="3"] .story-actions,.growth-sticky[data-stage="3"] .story-copy .edition-line,.growth-sticky[data-stage="3"] .scene-counter{display:none}.chapter{justify-content:flex-start;padding:0 7% 17%}.chapter-card{max-width:200px}.section{padding:80px 0}.section-wrap{width:calc(100% - 36px)}.decade{padding:76px 0}.decade-top,.vision-head,.voices-head,.events-head{align-items:flex-start;flex-direction:column;gap:12px}.stats{grid-template-columns:repeat(2,1fr)}.stat{padding:21px 12px 20px 0}.stat:not(:first-child){padding-left:14px}.stat:nth-child(2){border-right:0}.stat:nth-child(3){padding-left:0;border-top:1px solid var(--line)}.stat:nth-child(4){border-top:1px solid var(--line)}.stat strong{font-size:39px}.anniversary-lab{grid-template-columns:1fr;gap:22px;padding:21px 16px}.edition-wheel{width:228px;height:228px}.wheel-core{inset:64px}.edition-ring{width:27px;height:27px}.edition-ring[data-edition="10"]{width:33px;height:33px}.anniversary-copy h3{font-size:31px}.vision-grid{grid-template-columns:1fr}.pillar{min-height:245px}.pillar h3{margin-top:42px}.speaker-grid{grid-template-columns:repeat(2,1fr);gap:8px}.speaker{min-height:260px}.speaker-copy{left:12px;right:10px}.speaker-copy h3{font-size:18px}.event-grid{grid-template-columns:1fr}.event-card{min-height:175px}.timeline-layout,.faq-layout{grid-template-columns:1fr;gap:37px}.timeline-aside{position:static}.timeline-item{grid-template-columns:72px 1fr;gap:12px}.pass-layout{grid-template-columns:1fr;gap:20px}.pass-card-wrap{padding:5px 0 20px}.pass-card{padding:21px 22px}.pass-bottom{left:22px;right:22px;bottom:21px}.pass-title{font-size:27px}.roots{padding:54px 0}.footer-top{flex-direction:column}.footer-meta{flex-direction:column;gap:10px}.display{font-size:52px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+    /* The tree is the site map: a longer, four-zone journey with clear waypoints. */
+    .growth-story{height:430vh}
+    .growth-guide{width:158px}
+    .guide-steps{height:224px}
+    .guide-overview{display:block;margin-top:13px;padding-top:10px;border-top:1px solid rgba(244,239,228,.12);color:var(--gold2);font:8px var(--mono);letter-spacing:.04em}
+    .guide-overview:hover,.guide-overview:focus-visible{color:#fff;outline-color:var(--gold)}
+    .root-link{position:absolute;z-index:5;left:58%;bottom:17%;display:flex;align-items:center;gap:8px;padding:9px 13px;border:1px solid rgba(212,173,104,.48);border-radius:99px;background:rgba(7,18,15,.84);backdrop-filter:blur(9px);box-shadow:0 8px 24px rgba(0,0,0,.3);color:var(--gold2);font:9px var(--mono);letter-spacing:.06em;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .35s,transform .35s,visibility .35s}
+    .root-link span{color:var(--gold);font-size:13px}
+    .root-link:hover,.root-link:focus-visible{border-color:var(--gold2);background:rgba(1,121,111,.92);outline:2px solid rgba(238,213,161,.55);outline-offset:3px}
+    .growth-sticky[data-scroll-depth="roots"] .root-link{opacity:1;visibility:visible;transform:none}
+    .growth-sticky[data-immersive="true"] .story-copy{pointer-events:none}
+    #roots{scroll-margin-top:80px;position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% -35%,rgba(120,134,107,.22),transparent 60%),linear-gradient(180deg,#201b13 0%,#151911 48%,#111c16 100%)}
+    #roots:before{content:"";position:absolute;z-index:-1;inset:0;opacity:.18;background-image:radial-gradient(ellipse at 50% 0%,transparent 0 18%,rgba(191,151,91,.3) 18.2% 18.4%,transparent 18.6% 28%,rgba(191,151,91,.22) 28.2% 28.4%,transparent 28.6%),repeating-linear-gradient(173deg,transparent 0 32px,rgba(191,151,91,.08) 33px,transparent 34px 68px)}
+    #roots .section-wrap{position:relative}
+    #decade{background:radial-gradient(ellipse at 50% 0%,rgba(112,66,20,.17),transparent 55%),linear-gradient(180deg,#0b1c17,#0b1914)}
+    #vision{background:radial-gradient(ellipse at 50% 10%,rgba(1,121,111,.13),transparent 55%),#091511}
+    #speakers,#events,#timeline,#pass{scroll-margin-top:85px}
+    @media(max-width:900px){.growth-guide{width:auto}.guide-steps{height:auto}}
+    @media(max-width:680px){.growth-story{height:360vh}.root-link{left:8%;bottom:15%;font-size:8px}.growth-guide{grid-template-columns:minmax(86px,.65fr) 2fr;row-gap:4px}.guide-overview{grid-column:1/-1;margin-top:3px;padding-top:6px;font-size:7px}.guide-steps{height:auto;min-height:26px}}
+    /* Palette from the supplied Nirmaan colour reference. */
+    body{background:var(--pine);color:var(--linen)}
+    .site-nav{background:rgba(30,35,15,.88);border-color:rgba(245,240,225,.2)}
+    .growth-story{background:radial-gradient(ellipse at 50% 14%,rgba(135,135,90,.22),transparent 34%),radial-gradient(ellipse at 50% 75%,rgba(150,50,50,.34),transparent 47%),linear-gradient(180deg,#1E230F 0%,#2D0000 48%,#1E230F 100%)}
+    .growth-sticky:before{background:radial-gradient(ellipse at 52% 50%,rgba(245,240,225,.035),transparent 34%),linear-gradient(90deg,rgba(30,35,15,.82),rgba(45,0,0,.22) 54%,rgba(30,35,15,.05)),linear-gradient(180deg,rgba(30,35,15,.3),transparent 62%)}
+    .growth-sticky:after{inset:0;height:auto;background:radial-gradient(ellipse at 52% 48%,rgba(245,240,225,var(--gateway-glow,0)) 0%,rgba(150,50,50,var(--gateway-glow,0)) 12%,transparent 45%),radial-gradient(ellipse at 52% 70%,transparent 28%,rgba(45,0,0,.12) 62%,rgba(30,35,15,.9) 100%),linear-gradient(0deg,rgba(30,35,15,.75),transparent 70%)}.growth-sticky[data-immersive="true"]:after{opacity:1}
+    .story-copy h1 em{color:var(--linen);text-shadow:0 0 24px rgba(150,50,50,.55)}
+    .story-copy .edition-line,.eyebrow{color:var(--gold2)}
+    .nav-cta{border-color:var(--sanguine);color:var(--linen)}
+    .button{border-color:var(--sanguine);background:var(--sanguine);color:var(--linen)}
+    .button:hover{background:#ad4545;color:var(--linen)}
+    .growth-guide{background:rgba(30,35,15,.94);border-color:rgba(245,240,225,.2)}
+    .branch-link,.root-link{background:rgba(45,0,0,.94);border-color:rgba(245,240,225,.38);color:var(--linen)}
+    .branch-link:hover,.branch-link:focus-visible,.root-link:hover,.root-link:focus-visible{background:var(--sanguine);border-color:var(--linen);color:var(--linen)}
+    .branch-link i{background:var(--linen);box-shadow:0 0 10px rgba(245,240,225,.72)}
+    #roots{background:radial-gradient(ellipse at 50% -35%,rgba(135,135,90,.25),transparent 60%),linear-gradient(180deg,#2D0000 0%,#391513 48%,#1E230F 100%)}
+    #roots:before{opacity:.24;background-image:radial-gradient(ellipse at 50% 0%,transparent 0 18%,rgba(245,240,225,.3) 18.2% 18.4%,transparent 18.6% 28%,rgba(150,50,50,.5) 28.2% 28.4%,transparent 28.6%),repeating-linear-gradient(173deg,transparent 0 32px,rgba(245,240,225,.07) 33px,transparent 34px 68px)}
+    .partner-slot{border-color:rgba(245,240,225,.28);background:rgba(30,35,15,.38);color:var(--linen)}
+    #decade{background:radial-gradient(ellipse at 50% 0%,rgba(150,50,50,.24),transparent 55%),linear-gradient(180deg,#1E230F,#2D0000)}
+    .stats{background:var(--linen);border:1px solid rgba(150,50,50,.36);box-shadow:0 22px 70px rgba(0,0,0,.18)}
+    .stat{border-color:rgba(45,0,0,.19)}
+    .stat strong{color:var(--sanguine)}
+    .stat span{color:var(--sepia)}
+    #anniversary.anniversary-lab{border-color:rgba(150,50,50,.42);background:linear-gradient(120deg,rgba(150,50,50,.08),transparent 46%),var(--linen);box-shadow:0 24px 74px rgba(0,0,0,.2)}
+    #anniversary .anniversary-copy h3{color:var(--sepia)}
+    #anniversary .anniversary-copy>p{color:#51423b}
+    #anniversary .anniversary-copy .eyebrow,#anniversary .edition-caption{color:var(--sanguine)!important}
+    #anniversary .anniversary-copy .eyebrow:before{background:var(--sanguine)}
+    .edition-wheel{background:radial-gradient(circle,rgba(150,50,50,.12),transparent 57%);border-color:rgba(45,0,0,.2)}
+    .wheel-core{background:radial-gradient(circle at 35% 30%,#87875A,#1E230F 72%);border-color:rgba(245,240,225,.62)}
+    .edition-ring{background:#1E230F;border-color:rgba(245,240,225,.46)}
+    #vision{background:radial-gradient(ellipse at 50% 10%,rgba(135,135,90,.2),transparent 55%),#1E230F}
+    .pillar{background:linear-gradient(145deg,rgba(150,50,50,.24),rgba(45,0,0,.42) 56%,rgba(30,35,15,.92));border-color:rgba(245,240,225,.17)}
+    .voices{background:linear-gradient(180deg,#1E230F,#292417)}
+    .events{background:radial-gradient(ellipse at 78% 35%,rgba(150,50,50,.22),transparent 48%),#2D0000}
+    .event-card{background:linear-gradient(145deg,rgba(150,50,50,.2),rgba(30,35,15,.56));border-color:rgba(245,240,225,.15)}
+    .event-card:hover{border-color:var(--linen)}
+    .timeline{background:linear-gradient(180deg,#2D0000,#1E230F)}
+    .timeline-item:before{background:var(--sanguine);box-shadow:0 0 0 4px rgba(245,240,225,.12)}
+    .pass-section{background:radial-gradient(ellipse at 76% 47%,rgba(135,135,90,.25),transparent 42%),linear-gradient(135deg,#2D0000,#1E230F 74%)}
+    .pass-card{border-color:rgba(245,240,225,.65);background:radial-gradient(ellipse at 80% 10%,rgba(245,240,225,.75),transparent 31%),linear-gradient(128deg,#F5F0E1 0%,#e7c9bc 42%,#963232 100%)}
+    .faq{background:#2D0000}
+    .site-footer{background:#1E230F}
+    @media(max-width:680px){.stats{border-radius:3px}.anniversary-lab{margin-top:35px}.growth-sticky[data-stage="3"] .story-copy h1 em{color:var(--linen)}}
+    /* Nirmaan fly-through palette and progressive chapter stage. */
+    :root{--night:#07120f;--surface:#0e1f19;--moss:#1a3a2b;--soil:#120d09;--bark:#3a2a1e;--canopy:#123326;--canopy-light:#1f4a35;--leaf:#7ccf8a;--sun:#f0b24a;--fruit:#c2453b;--cream:#f1ead8;--cream-bg:#f4ecd8;--ink:#10201a;--muted:#a9b8a8;--pine:var(--night);--green:var(--moss);--linen:var(--cream);--gold:var(--sun);--gold2:var(--sun);--rust:var(--fruit);--sepia:var(--soil);--sanguine:var(--fruit);--line:rgba(241,234,216,.15);--content:1240px}
+    html{scroll-behavior:auto;scroll-padding-top:92px}body{background:var(--night);color:var(--cream)}
+    .growth-story{height:100svh;background:linear-gradient(180deg,var(--soil) 0%,var(--night) 28%,var(--canopy) 58%,var(--canopy-light) 82%,var(--night) 100%)}
+    .growth-sticky{height:100svh;min-height:100svh;position:relative;top:auto;background:radial-gradient(ellipse at 50% 40%,rgba(31,74,53,.28),transparent 58%),var(--night)}
+    .growth-sticky:before{background:radial-gradient(ellipse at 50% 55%,rgba(240,178,74,.08),transparent 36%),linear-gradient(180deg,rgba(18,13,9,.3),rgba(7,18,15,.12) 40%,rgba(14,31,25,.15) 72%,rgba(18,13,9,.5));z-index:1;pointer-events:none}
+    .growth-sticky:after{inset:0;height:auto;background:radial-gradient(ellipse at 52% 48%,rgba(240,178,74,var(--gateway-glow,0)) 0%,transparent 30%),radial-gradient(ellipse at 50% 50%,transparent 30%,rgba(7,18,15,.2) 70%,rgba(7,18,15,.72) 100%);opacity:1}
+    #treeCanvas{z-index:0}
+    .depth-illustrations{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;perspective:1000px}
+    .depth-layer{position:absolute;inset:0;width:100%;height:100%;opacity:0;transform-origin:50% 50%;will-change:transform,opacity;mix-blend-mode:screen}
+    .depth-layer path,.depth-layer ellipse,.depth-layer circle{vector-effect:non-scaling-stroke}
+    .story-copy{z-index:3}.story-copy h1 em{color:var(--sun)}
+    .chapter{display:none}
+    .chapter-caption{position:absolute;z-index:6;left:max(5vw,calc((100vw - var(--content))/2));bottom:6vh;width:min(410px,calc(100vw - 48px));display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:start;padding:15px 17px;border:1px solid rgba(241,234,216,.17);border-left:2px solid var(--sun);background:rgba(14,31,25,.88);box-shadow:0 20px 54px rgba(0,0,0,.28);backdrop-filter:blur(12px);opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .35s,transform .35s,visibility .35s}
+    .chapter-caption.visible{opacity:1;visibility:visible;transform:none}
+    .chapter-mark{min-height:42px;display:grid;place-items:center}.chapter-mosaic{display:grid;grid-template-columns:repeat(3,6px);gap:3px;transform:rotate(-8deg)}.chapter-mosaic i{width:6px;height:6px;background:var(--sun);opacity:.82}.chapter-mosaic i:nth-child(2n){background:var(--leaf);opacity:.72}.chapter-mosaic i:nth-child(5){background:var(--fruit)}
+    .chapter-label{margin:0 0 5px;color:var(--sun);font:9px var(--mono);letter-spacing:.14em;text-transform:uppercase}.chapter-caption h2{margin:0;color:var(--cream);font:400 23px/1.12 var(--serif)}.chapter-line{margin:7px 0 9px;color:var(--muted);font-size:11px;line-height:1.55}.chapter-link{color:var(--sun);font:9px var(--mono);letter-spacing:.05em;pointer-events:auto}.chapter-link:hover,.chapter-link:focus-visible{color:var(--cream);outline:2px solid var(--sun);outline-offset:4px}
+    .edition-counter{font:7px var(--mono);line-height:1.4;text-align:center;color:var(--cream);letter-spacing:.08em}.edition-counter b{display:block;color:var(--sun);font:400 22px var(--serif)}
+    .pass-burst{position:absolute;z-index:2;left:50%;top:50%;width:min(72vw,760px);aspect-ratio:1;transform:translate(-50%,-50%) scale(var(--pass-scale,.2));opacity:var(--pass-burst-opacity,0);pointer-events:none}
+    .pass-burst i{position:absolute;inset:8%;border:1px solid rgba(240,178,74,.85);border-radius:50%;box-shadow:0 0 38px rgba(240,178,74,.2),inset 0 0 32px rgba(240,178,74,.1)}.pass-burst i:nth-child(2){inset:19%;border-color:rgba(241,234,216,.52)}.pass-burst i:nth-child(3){inset:31%;border-color:rgba(240,178,74,.42)}.pass-burst i:nth-child(4){inset:43%;border-color:rgba(240,178,74,.24)}
+    .pass-reveal{position:absolute;z-index:7;left:50%;top:48%;width:min(310px,78vw);padding:19px 21px;border:1px solid rgba(240,178,74,.6);background:linear-gradient(145deg,rgba(14,31,25,.95),rgba(18,13,9,.92));box-shadow:0 20px 80px rgba(0,0,0,.42),0 0 45px rgba(240,178,74,.12);color:var(--cream);opacity:var(--pass-card-opacity,0);transform:translate(-50%,-40%) scale(var(--pass-card-scale,.88));pointer-events:none}
+    .pass-reveal p{margin:0 0 8px;color:var(--sun);font:8px var(--mono);letter-spacing:.15em}.pass-reveal h2{margin:0 0 12px;font:400 30px/.98 var(--serif)}.pass-reveal a{display:inline-flex;gap:8px;color:var(--sun);font:9px var(--mono);pointer-events:auto}
+    .growth-sticky[data-stage="3"] .branch-nav{opacity:0;visibility:hidden}
+    .growth-sticky[data-scroll-depth="voices"] .branch-nav,.growth-sticky[data-scroll-depth="events"] .branch-nav,.growth-sticky[data-scroll-depth="timeline"] .branch-nav,.growth-sticky[data-scroll-depth="pass"] .branch-nav,.growth-sticky[data-scroll-depth="faqs"] .branch-nav{opacity:1;visibility:visible}
+    .growth-sticky[data-scroll-depth="voices"] .branch-hint,.growth-sticky[data-scroll-depth="events"] .branch-hint,.growth-sticky[data-scroll-depth="timeline"] .branch-hint,.growth-sticky[data-scroll-depth="pass"] .branch-hint,.growth-sticky[data-scroll-depth="faqs"] .branch-hint{opacity:1}
+    .growth-sticky[data-scroll-depth="roots"] .root-link{opacity:1;visibility:visible;transform:none}
+    .growth-guide{background:rgba(14,31,25,.94);border-color:rgba(241,234,216,.2)}.guide-step[aria-current="step"] .guide-node,.guide-step.is-complete .guide-node{background:var(--sun);border-color:var(--sun)}.guide-step[aria-current="step"] .guide-node{box-shadow:0 0 10px rgba(240,178,74,.5)}
+    .nav-cta,.button{background:var(--sun);color:var(--night);border-color:var(--sun)}.nav-cta:hover,.button:hover{background:#ffd17b;color:var(--night)}
+    #roots{background:linear-gradient(180deg,var(--soil),var(--surface));color:var(--cream)}#decade{background:linear-gradient(180deg,var(--night),var(--surface));color:var(--cream)}#vision{background:linear-gradient(180deg,var(--surface),var(--canopy));color:var(--cream)}#speakers{background:var(--canopy);color:var(--cream)}#events{background:linear-gradient(180deg,var(--canopy),var(--canopy-light));color:var(--cream)}#timeline{background:var(--canopy-light);color:var(--cream)}#pass{background:var(--cream-bg);color:var(--ink)}#faqs{background:var(--night);color:var(--cream)}.site-footer{background:#050d0a;color:var(--cream)}
+    .roots-title,.section-title,.roots-copy,.section-intro,.faq-item summary{color:inherit}.partner-slot{border-color:rgba(241,234,216,.25);color:var(--cream)}
+    .stats{background:rgba(14,31,25,.86);border-color:rgba(241,234,216,.17)}.stat{border-color:rgba(241,234,216,.15)}.stat strong{color:var(--sun)}.stat span{color:var(--muted)}
+    #anniversary.anniversary-lab{background:linear-gradient(135deg,rgba(31,74,53,.42),rgba(14,31,25,.94));border-color:rgba(240,178,74,.28)}#anniversary .anniversary-copy h3{color:var(--cream)}#anniversary .anniversary-copy>p{color:var(--muted)}#anniversary .anniversary-copy .eyebrow,#anniversary .edition-caption{color:var(--sun)!important}.edition-wheel{background:radial-gradient(circle,rgba(240,178,74,.1),transparent 58%);border-color:rgba(240,178,74,.25)}.wheel-core{background:radial-gradient(circle at 35% 30%,var(--canopy),var(--night) 75%)}.edition-ring[aria-pressed="true"]{background:var(--sun);color:var(--night)}
+    .pillar{background:linear-gradient(145deg,rgba(26,58,43,.9),rgba(14,31,25,.96));border-color:rgba(241,234,216,.14)}.event-card{background:linear-gradient(145deg,rgba(18,51,38,.86),rgba(14,31,25,.9));border-color:rgba(241,234,216,.15)}.event-card:hover{border-color:var(--sun)}.timeline-item:before{background:var(--sun)}.pass-section:after{border-color:rgba(16,32,26,.1);box-shadow:0 0 0 70px rgba(16,32,26,.025),0 0 0 140px rgba(16,32,26,.018)}
+    #pass .eyebrow,#pass .section-title,#pass .section-intro,#pass .pass-benefits li,#pass .claim-note{color:var(--ink)}#pass .pass-benefits li{border-color:rgba(16,32,26,.16)}#pass .pass-benefits li:before{color:#a66b13}#pass .pass-card{border-color:rgba(16,32,26,.35);background:linear-gradient(135deg,#fff8e9,var(--sun) 64%,#d99031);color:var(--ink);box-shadow:0 24px 70px rgba(16,32,26,.2)}#pass .pass-card:after{border-color:rgba(16,32,26,.24)}#pass .claim-note{opacity:.7}
+    .coming-soon{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border:1px solid rgba(240,178,74,.4);border-radius:999px;color:var(--sun);font:8px var(--mono);letter-spacing:.08em;text-transform:uppercase}.coming-soon:before{content:"";width:5px;height:5px;border-radius:50%;background:var(--sun)}#pass .coming-soon{color:#725019;border-color:rgba(114,80,25,.34)}#pass .coming-soon:before{background:#a66b13}
+    .pixel-divider{height:36px;width:min(calc(100% - 48px),var(--content));margin:0 auto;display:flex;align-items:flex-end;gap:2px;overflow:hidden;pointer-events:none}.pixel-tile{display:block;flex:1 1 0;height:var(--tile-height,18px);background:var(--tile-current,var(--bark));opacity:.74;will-change:transform,opacity;transform:translateY(0);transition:background-color .35s}
+    .pixel-divider[data-tone="soil"]{--tile-current:var(--bark);--tile-next:var(--surface)}.pixel-divider[data-tone="bark"]{--tile-current:var(--bark);--tile-next:var(--canopy)}.pixel-divider[data-tone="canopy"]{--tile-current:var(--canopy);--tile-next:var(--canopy-light)}.pixel-divider[data-tone="leaf"]{--tile-current:var(--canopy-light);--tile-next:var(--surface)}.pixel-divider[data-tone="sun"]{--tile-current:var(--canopy-light);--tile-next:var(--cream-bg)}.pixel-divider[data-tone="cream"]{--tile-current:var(--cream-bg);--tile-next:var(--night)}
+    @media(max-width:767px){.growth-story{height:100svh}.growth-sticky{min-height:100svh}.depth-layer[data-layer="root-nodes"],.depth-layer[data-layer="branches"]{display:none}.depth-layer{mix-blend-mode:normal}.chapter-caption{left:14px;bottom:104px;width:min(390px,calc(100vw - 28px));padding:12px;backdrop-filter:none}.chapter-caption h2{font-size:20px}.pass-burst{width:min(94vw,520px)}.pass-reveal{top:45%;padding:15px 17px}.pixel-divider{height:26px;gap:1px}.pixel-tile{opacity:.55}.site-nav,.growth-guide,.branch-link,.root-link{backdrop-filter:none!important}.growth-sticky:after{background:radial-gradient(ellipse at 50% 48%,rgba(240,178,74,var(--gateway-glow,0)),transparent 38%),linear-gradient(180deg,rgba(7,18,15,.1),rgba(7,18,15,.48))}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.growth-story{height:auto;min-height:0}.growth-sticky{position:relative!important;top:auto!important;height:84svh;min-height:500px}.chapter-caption{opacity:0!important;visibility:hidden!important}.depth-layer,.pass-burst,.pass-reveal{display:none!important}.growth-guide{transition:opacity .2s,visibility .2s,transform .2s}.pixel-tile{transition:opacity .25s!important;transform:none!important}}
+    :root{--night:#07120f;--surface:#0e1f19;--moss:#1a3a2b;--soil:#120d09;--bark:#3a2a1e;--canopy:#123326;--canopy-light:#1f4a35;--leaf:#7ccf8a;--sun:#f0b24a;--fruit:#c2453b;--cream:#f1ead8;--cream-bg:#f4ecd8;--ink:#10201a;--muted:#a9b8a8;--pine:var(--night);--green:var(--moss);--linen:var(--cream);--gold:var(--sun);--gold2:var(--sun);--rust:var(--fruit);--sepia:var(--soil);--sanguine:var(--fruit);--line:rgba(241,234,216,.15)}
+    .growth-story{height:100svh;background:linear-gradient(180deg,var(--soil),var(--night) 28%,var(--canopy) 62%,var(--canopy-light) 82%,var(--night))}
+    .growth-sticky{height:100svh;min-height:100svh;position:relative;top:auto;will-change:transform}
+    .depth-layer{transform:translate3d(0,0,0);mix-blend-mode:screen}
+    .chapter-caption{bottom:max(5vh,34px)}
+    .growth-sticky[data-scroll-depth="roots"] .chapter-caption,.growth-sticky[data-scroll-depth="trunk"] .chapter-caption,.growth-sticky[data-scroll-depth="vision"] .chapter-caption,.growth-sticky[data-scroll-depth="voices"] .chapter-caption,.growth-sticky[data-scroll-depth="events"] .chapter-caption,.growth-sticky[data-scroll-depth="timeline"] .chapter-caption,.growth-sticky[data-scroll-depth="pass"] .chapter-caption,.growth-sticky[data-scroll-depth="faqs"] .chapter-caption{border-left-color:var(--leaf)}
+    .growth-sticky[data-scroll-depth="vision"] .branch-nav,.growth-sticky[data-scroll-depth="voices"] .branch-nav,.growth-sticky[data-scroll-depth="events"] .branch-nav,.growth-sticky[data-scroll-depth="timeline"] .branch-nav,.growth-sticky[data-scroll-depth="pass"] .branch-nav,.growth-sticky[data-scroll-depth="faqs"] .branch-nav{opacity:1;visibility:visible}
+    .growth-sticky[data-scroll-depth="vision"] .branch-hint,.growth-sticky[data-scroll-depth="voices"] .branch-hint,.growth-sticky[data-scroll-depth="events"] .branch-hint,.growth-sticky[data-scroll-depth="timeline"] .branch-hint,.growth-sticky[data-scroll-depth="pass"] .branch-hint,.growth-sticky[data-scroll-depth="faqs"] .branch-hint{opacity:1}
+    .growth-sticky[data-scroll-depth="trunk"] .root-link,.growth-sticky[data-scroll-depth="vision"] .root-link,.growth-sticky[data-scroll-depth="voices"] .root-link,.growth-sticky[data-scroll-depth="events"] .root-link,.growth-sticky[data-scroll-depth="timeline"] .root-link,.growth-sticky[data-scroll-depth="pass"] .root-link,.growth-sticky[data-scroll-depth="faqs"] .root-link{opacity:0;visibility:hidden}
+    .growth-sticky[data-scroll-depth="roots"] .story-actions,.growth-sticky[data-scroll-depth="trunk"] .story-actions,.growth-sticky[data-scroll-depth="vision"] .story-actions,.growth-sticky[data-scroll-depth="voices"] .story-actions,.growth-sticky[data-scroll-depth="events"] .story-actions,.growth-sticky[data-scroll-depth="timeline"] .story-actions,.growth-sticky[data-scroll-depth="pass"] .story-actions,.growth-sticky[data-scroll-depth="faqs"] .story-actions{opacity:0;pointer-events:none}
+    .pass-reveal{z-index:7}
+    .pixel-divider{position:relative}
+    .coming-soon{white-space:nowrap}
+    .partner-slot .coming-soon{margin-left:5px}
+    .site-nav a:focus-visible,.growth-guide a:focus-visible,.branch-link:focus-visible,.root-link:focus-visible,.button:focus-visible,.filter:focus-visible,.edition-ring:focus-visible,.faq-item summary:focus-visible,.chapter-link:focus-visible{outline:2px solid var(--sun);outline-offset:4px}
+    @media(max-width:767px){.growth-story{height:100svh}.growth-sticky{min-height:100svh}.depth-layer[data-layer="root-nodes"],.depth-layer[data-layer="branches"]{display:none}.depth-layer{mix-blend-mode:normal}.chapter-caption{left:14px;bottom:100px;width:min(390px,calc(100vw - 28px));padding:12px;backdrop-filter:none}.chapter-caption h2{font-size:20px}.pixel-divider{height:26px;gap:1px}.site-nav,.growth-guide,.branch-link,.root-link{backdrop-filter:none!important}.pass-burst{box-shadow:none}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.growth-story{height:auto;min-height:0}.growth-sticky{position:relative!important;top:auto!important;height:84svh;min-height:500px}.chapter-caption,.pass-burst,.pass-reveal{display:none!important}.depth-layer{display:none!important}.pixel-tile{transform:none!important;will-change:auto!important}.growth-guide{transition:none}}
+    @media(max-width:767px){.growth-sticky:before{background:linear-gradient(180deg,rgba(7,18,15,.25),rgba(7,18,15,.08) 44%,rgba(7,18,15,.32));z-index:1}.growth-sticky:after{background:linear-gradient(180deg,transparent 50%,rgba(7,18,15,.42));}.depth-layer{mix-blend-mode:normal}.pixel-tile{will-change:transform,opacity}}
+    .site-nav{background:rgba(7,18,15,.84);border-color:rgba(241,234,216,.16)}
+    .growth-guide{background:rgba(14,31,25,.94);border-color:rgba(241,234,216,.2)}
+    .branch-link,.root-link{background:rgba(7,18,15,.88);border-color:rgba(240,178,74,.45);color:var(--cream)}
+    .branch-link:hover,.branch-link:focus-visible,.root-link:hover,.root-link:focus-visible{background:var(--moss);border-color:var(--sun);color:var(--cream)}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.growth-story{height:auto!important;min-height:0}.growth-sticky{position:relative!important;top:auto!important;height:84svh;min-height:500px}.chapter-caption,.pass-burst,.pass-reveal,.depth-layer{display:none!important}.pixel-tile{transform:none!important;will-change:auto!important}.reveal{opacity:1!important;transform:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-nav">
+    <a class="brand" href="#home" aria-label="MES 2027 Nirmaan home"><span class="brand-mark">N</span><span class="brand-name">MES 2027 <span>/</span> NIRMAAN</span><span class="edition-chip">10TH EDITION</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation"><a href="#home">Home</a><a href="#vision">Vision</a><a href="#speakers">Speakers</a><a href="#events">Events</a><a href="#timeline">Timeline</a><a href="#pass">Pass</a><a href="#faqs">FAQs</a></nav>
+    <a class="nav-cta" href="#pass">Get your pass <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">☰</button>
+  </header>
+  <aside class="growth-guide" id="growthGuide" aria-label="Interactive map through the Nirmaan tree">
+    <div><div class="guide-head"><span>TREE MAP</span><span id="guideCount">01 / 09</span></div><p class="guide-current" id="guideCurrent">Begin with the seed.</p></div>
+    <nav class="guide-steps" aria-label="Jump to a place in the tree">
+      <a class="guide-step" href="#home" data-guide-link="0" aria-label="Seed, return to the tree overview"><span class="guide-node"></span><span class="guide-label">Seed</span></a>
+      <a class="guide-step" href="#roots" data-guide-link="1" aria-label="Roots, sponsors and partners"><span class="guide-node"></span><span class="guide-label">Roots</span></a>
+      <a class="guide-step" href="#decade" data-guide-link="2" aria-label="Trunk, ten years of building"><span class="guide-node"></span><span class="guide-label">Trunk</span></a>
+      <a class="guide-step" href="#vision" data-guide-link="3" aria-label="Vision, the Nirmaan philosophy"><span class="guide-node"></span><span class="guide-label">Vision</span></a>
+      <a class="guide-step" href="#speakers" data-guide-link="4" aria-label="Canopy branch, speakers"><span class="guide-node"></span><span class="guide-label">Voices</span></a>
+      <a class="guide-step" href="#events" data-guide-link="5" aria-label="Canopy branch, events"><span class="guide-node"></span><span class="guide-label">Events</span></a>
+      <a class="guide-step" href="#timeline" data-guide-link="6" aria-label="Canopy branch, timeline"><span class="guide-node"></span><span class="guide-label">Timeline</span></a>
+      <a class="guide-step" href="#pass" data-guide-link="7" aria-label="Canopy branch, delegate pass"><span class="guide-node"></span><span class="guide-label">Pass</span></a>
+      <a class="guide-step" href="#faqs" data-guide-link="8" aria-label="Canopy, frequently asked questions"><span class="guide-node"></span><span class="guide-label">FAQs</span></a>
+    </nav>
+    <a class="guide-overview" href="#home">↶ Return to tree overview</a>
+  </aside>
+
+  <main>
+    <section class="growth-story" id="home" aria-label="A seed becomes an ecosystem">
+      <div class="growth-sticky" id="growthStage" data-stage="0">
+        <canvas id="treeCanvas" aria-label="An interactive 3D seed grows into a tree"></canvas>
+        <div class="depth-illustrations" aria-hidden="true">
+          <svg class="depth-layer" data-layer="roots" data-depth="520" data-x="-22" data-start=".07" data-end=".33" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="var(--leaf)" stroke-linecap="round" stroke-linejoin="round"><path d="M720 520 C716 618 652 640 548 678 S366 742 214 852"/><path d="M714 584 C653 646 611 698 585 812"/><path d="M682 625 C594 646 475 650 336 700 S190 764 118 824"/><path d="M744 540 C776 618 858 651 966 686 S1140 741 1266 854"/><path d="M757 592 C850 647 918 700 952 816"/><path d="M792 628 C904 649 1016 659 1125 703 S1270 769 1350 825"/><path d="M644 664 C602 715 568 758 520 790 M865 664 C913 718 961 763 1000 794"/></g></svg>
+          <svg class="depth-layer" data-layer="root-nodes" data-depth="640" data-x="-18" data-start=".1" data-end=".3" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice"><g fill="var(--sun)"><circle cx="214" cy="852" r="7"/><circle cx="585" cy="812" r="6"/><circle cx="118" cy="824" r="5"/><circle cx="1266" cy="854" r="7"/><circle cx="952" cy="816" r="6"/><circle cx="1350" cy="825" r="5"/></g></svg>
+          <svg class="depth-layer" data-layer="trunk" data-depth="780" data-x="0" data-start=".2" data-end=".58" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="var(--bark)" stroke-width="18" stroke-linecap="round"><path d="M714 918 C698 758 746 618 714 450 S736 197 712 -40"/><path d="M744 918 C764 751 714 625 750 450 S721 195 750 -40"/></g><g fill="none" stroke="var(--sun)" stroke-opacity=".6" stroke-width="3"><ellipse cx="729" cy="730" rx="58" ry="17"/><ellipse cx="729" cy="730" rx="82" ry="26"/><ellipse cx="729" cy="730" rx="108" ry="35"/><ellipse cx="729" cy="730" rx="136" ry="44"/><ellipse cx="729" cy="730" rx="164" ry="53"/><ellipse cx="729" cy="730" rx="192" ry="62"/><ellipse cx="729" cy="730" rx="220" ry="71"/><ellipse cx="729" cy="730" rx="248" ry="80"/><ellipse cx="729" cy="730" rx="276" ry="89"/><ellipse cx="729" cy="730" rx="304" ry="98"/></g></svg>
+          <svg class="depth-layer" data-layer="branches" data-depth="960" data-x="22" data-start=".34" data-end=".78" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="var(--canopy-light)" stroke-width="9" stroke-linecap="round"><path d="M724 540 C656 464 570 428 478 365 S338 286 222 270"/><path d="M724 500 C798 433 858 375 930 300 S1062 236 1202 218"/><path d="M710 407 C622 346 548 274 488 186 S372 130 300 110"/><path d="M746 382 C832 322 898 241 954 165 S1072 113 1144 90"/><path d="M654 455 C546 461 438 474 328 516 S214 542 136 534"/><path d="M802 438 C918 440 1020 478 1124 522 S1248 548 1328 538"/></g></svg>
+          <svg class="depth-layer" data-layer="canopy" data-depth="1200" data-x="0" data-start=".43" data-end=".9" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice"><g fill="var(--canopy-light)" fill-opacity=".7"><ellipse cx="268" cy="280" rx="154" ry="90"/><ellipse cx="478" cy="194" rx="144" ry="88"/><ellipse cx="650" cy="292" rx="168" ry="102"/><ellipse cx="858" cy="210" rx="158" ry="92"/><ellipse cx="1066" cy="278" rx="170" ry="98"/><ellipse cx="1230" cy="198" rx="146" ry="86"/><ellipse cx="394" cy="390" rx="146" ry="80"/><ellipse cx="1010" cy="396" rx="158" ry="86"/></g><g fill="var(--leaf)" fill-opacity=".7"><ellipse cx="280" cy="250" rx="20" ry="9" transform="rotate(-28 280 250)"/><ellipse cx="536" cy="160" rx="22" ry="9" transform="rotate(26 536 160)"/><ellipse cx="704" cy="260" rx="19" ry="8" transform="rotate(-18 704 260)"/><ellipse cx="936" cy="173" rx="24" ry="9" transform="rotate(31 936 173)"/><ellipse cx="1110" cy="246" rx="21" ry="9" transform="rotate(-25 1110 246)"/><ellipse cx="1222" cy="160" rx="20" ry="9" transform="rotate(18 1222 160)"/></g></svg>
+        </div>
+        <nav class="branch-nav" aria-label="Follow branches to summit features">
+          <a class="branch-link" href="#decade" data-x="-.1" data-y="3.25" data-z="1.05"><i></i>10 years</a>
+          <a class="branch-link" href="#vision" data-x="0.1" data-y="5.15" data-z="1.1"><i></i>Vision</a>
+          <a class="branch-link" href="#speakers" data-x="-1.8" data-y="6.2" data-z=".5"><i></i>Speakers</a>
+          <a class="branch-link" href="#events" data-x="1.95" data-y="5.9" data-z=".2"><i></i>Events</a>
+          <a class="branch-link" href="#timeline" data-x="-2.2" data-y="4.6" data-z="-.5"><i></i>Timeline</a>
+          <a class="branch-link" href="#pass" data-x="2.15" data-y="4.35" data-z="-.4"><i></i>Get pass</a>
+          <a class="branch-link" href="#faqs" data-x=".55" data-y="7.45" data-z="0"><i></i>FAQs</a>
+        </nav>
+        <a class="root-link" href="#roots"><span aria-hidden="true">✳</span> Follow the roots · Partners</a>
+        <div class="branch-hint">SELECT A BRANCH · DRAG TO TURN · SCROLL TO ENTER</div>
+        <div class="cityline" aria-hidden="true"></div>
+        <div class="story-copy">
+          <p class="edition-line">MANIPAL ENTREPRENEURSHIP SUMMIT · 10TH EDITION · 2017—2027</p>
+          <h1 id="storyTitle">Ideas don't<br>build themselves.<br><em>We do.</em></h1>
+          <p class="dek" id="storyDek">Ten years of giving good ideas the ground, people and belief to grow.</p>
+          <div class="story-actions"><a class="button" href="#pass">Enter the ecosystem <span aria-hidden="true">↗</span></a><a class="text-link" href="#vision"><span>↓</span> Explore Nirmaan</a></div>
+          <div class="scene-counter"><strong id="sceneNumber">01</strong><span class="scene-progress"><i id="sceneProgress"></i></span><span id="sceneLabel">THE BEGINNING</span></div>
+        </div>
+        <article class="chapter-caption" id="chapterCaption" aria-live="polite" aria-atomic="true">
+          <div class="chapter-mark"><span class="chapter-mosaic" id="chapterMosaic" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="edition-counter" id="journeyEdition" hidden>EDITION <b>I</b> / X</span></div>
+          <div><p class="chapter-label" id="chapterLabel">SEED · 01 / 09</p><h2 id="chapterTitle">Every forest begins somewhere.</h2><p class="chapter-line" id="chapterLine">A single idea. A little courage. Room to take root.</p><a class="chapter-link" id="chapterLink" href="#home">Open this chapter <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <div class="pass-burst" id="passBurst" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <article class="pass-reveal" id="passReveal" aria-label="Delegate pass preview"><p>10TH EDITION · MES 2027</p><h2>Delegate<br>All-Access</h2><a href="#pass">Explore the pass <span aria-hidden="true">↗</span></a></article>
+        <div class="chapter chapter-one"><div class="chapter-card"><b>Every forest begins somewhere.</b>A single idea. A little courage. Room to take root.</div></div>
+        <div class="chapter chapter-two"><div class="chapter-card"><b>Growth needs good ground.</b>Mentors, collaborators and the freedom to try again.</div></div>
+        <div class="chapter chapter-three"><div class="chapter-card"><b>Then it becomes bigger than you.</b>A decade in the making. An ecosystem still growing.</div></div>
+        <div class="scroll-cue">SCROLL INTO THE TREE</div>
+      </div>
+    </section>
+
+    <div class="pixel-divider" data-tone="soil" aria-hidden="true"></div>
+
+    <section class="roots" id="roots" aria-label="Sponsors and partners, the roots of the ecosystem" data-guide-step="1">
+      <div class="section-wrap"><p class="eyebrow">Below the surface · the roots</p><h2 class="roots-title">Every strong tree has roots.</h2><p class="roots-copy">Partners and sponsors help the next generation of ideas take hold. 2027 partners will be announced soon.</p><div class="root-partners"><span class="partner-slot"><span>✳</span> Title partner · <span class="coming-soon">Coming soon</span></span><span class="partner-slot">Innovation Mela partner · <span class="coming-soon">Coming soon</span></span><span class="partner-slot">Community partners · <span class="coming-soon">Coming soon</span></span><span class="partner-slot">Event partners · <span class="coming-soon">Coming soon</span></span></div></div>
+    </section>
+
+    <div class="pixel-divider" data-tone="bark" aria-hidden="true"></div>
+
+    <section class="decade" id="decade" data-guide-step="2">
+      <div class="section-wrap">
+        <div class="decade-top reveal"><div><p class="eyebrow">The trunk · a decade of building</p><h2 class="section-title">Ten years.<br><em style="color:var(--gold2)">Countless beginnings.</em></h2></div><p class="section-intro">What started as a gathering of builders has become a meeting ground for students, founders, investors and the ideas that move between them.</p></div>
+        <div class="stats reveal"><div class="stat"><strong>10</strong><span>editions of the summit</span></div><div class="stat"><strong>30K<span style="display:inline;font-size:.5em">+</span></strong><span>students and alumni in our community</span></div><div class="stat"><strong>150<span style="display:inline;font-size:.5em">+</span></strong><span>startups mentored and showcased</span></div><div class="stat"><strong>₹50L<span style="display:inline;font-size:.5em">+</span></strong><span>in prize pools and grants</span></div></div>
+        <div class="anniversary-lab reveal" id="anniversary">
+          <div class="edition-wheel" aria-label="Choose one of the ten MES editions"><div class="wheel-core"><small>MES EDITION</small><strong id="editionMark">X</strong><small id="editionIndex">10 / 10</small></div>
+            <button class="edition-ring" data-edition="1" aria-label="Select edition one">I</button><button class="edition-ring" data-edition="2" aria-label="Select edition two">II</button><button class="edition-ring" data-edition="3" aria-label="Select edition three">III</button><button class="edition-ring" data-edition="4" aria-label="Select edition four">IV</button><button class="edition-ring" data-edition="5" aria-label="Select edition five">V</button><button class="edition-ring" data-edition="6" aria-label="Select edition six">VI</button><button class="edition-ring" data-edition="7" aria-label="Select edition seven">VII</button><button class="edition-ring" data-edition="8" aria-label="Select edition eight">VIII</button><button class="edition-ring" data-edition="9" aria-label="Select edition nine">IX</button><button class="edition-ring" data-edition="10" aria-label="Select edition ten">X</button>
+          </div>
+          <div class="anniversary-copy"><p class="eyebrow">The tenth ring · 2017—2027</p><p class="edition-caption" id="editionCaption">EDITION X / THE NEXT RING</p><h3 id="editionHeadline">Ten editions.<br>One living ecosystem.</h3><p id="editionDescription">Each edition adds a ring of ideas, builders and possibility. Nirmaan marks the tenth—and opens the ground for what comes next.</p>
+
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="pixel-divider" data-tone="canopy" aria-hidden="true"></div>
+    <div class="hairline"></div>
+
+    <section class="section vision" id="vision" data-guide-step="3">
+      <div class="section-wrap">
+        <div class="vision-head reveal"><div><p class="eyebrow">Branches of the Nirmaan philosophy</p><h2 class="section-title">Rooted in purpose.<br><em style="color:var(--gold2)">Built for what’s next.</em></h2></div><p class="section-intro">A venture is never built alone. It takes discovery, the right support, and the conviction to make something that lasts.</p></div>
+        <div class="vision-grid">
+          <article class="pillar reveal"><span class="pillar-number">01 / THE SEED</span><svg class="pillar-icon" viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="M39 66c-6-14-6-29 1-43 5 11 8 23 1 43Z" stroke="#d4ad68"/><path d="M40 52c-17-2-25-12-27-26 16 1 26 9 27 26Z" stroke="#d4ad68"/><path d="M41 48c3-14 13-22 28-23-3 15-12 23-28 23Z" stroke="#d4ad68"/><path d="M40 64v10m-9-1h18" stroke="#d4ad68"/></svg><h3>Ideation & discovery</h3><p>Give an instinct room to become a question, a prototype and a first brave attempt.</p><span class="pillar-tag">Find the beginning</span></article>
+          <article class="pillar reveal"><span class="pillar-number">02 / THE TRUNK</span><svg class="pillar-icon" viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="M39 72V19c0-8 11-9 12-1v54M40 50 25 35m26 7 13-15M39 61 23 54" stroke="#d4ad68" stroke-width="1.2"/><path d="M18 35c5-8 12-8 17 0-5 7-12 7-17 0Zm28-18c5-8 12-8 17 0-5 7-12 7-17 0Z" stroke="#d4ad68"/></svg><h3>Incubation & mentorship</h3><p>Find the people, feedback and practical know-how that help an early idea hold its shape.</p><span class="pillar-tag">Build with intention</span></article>
+          <article class="pillar reveal"><span class="pillar-number">03 / THE CANOPY</span><svg class="pillar-icon" viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="M40 68V45m0 5c-8-14-19-17-28-12 2 13 12 20 28 17Zm0-8c7-17 18-21 29-16-2 14-12 22-29 22Z" stroke="#d4ad68"/><circle cx="40" cy="28" r="17" stroke="#d4ad68"/><path d="M40 11v34M23 28h34M28 16l24 24m0-24L28 40" stroke="#d4ad68" opacity=".5"/></svg><h3>Scale & capital</h3><p>Meet the networks, customers and capital that can take meaningful work further.</p><span class="pillar-tag">Make the impact travel</span></article>
+        </div>
+      </div>
+    </section>
+    <div class="pixel-divider" data-tone="canopy" aria-hidden="true"></div>
+
+    <section class="section voices" id="speakers" data-guide-step="4">
+      <div class="section-wrap">
+        <div class="voices-head reveal"><div><p class="eyebrow">In the canopy · people who move ideas</p><h2 class="section-title">The voices<br><em style="color:var(--gold2)">behind the growth.</em></h2></div><p class="section-intro">A look back at some of the founders and storytellers who have joined the MES community. The 2027 speaker lineup will be announced soon. <span class="coming-soon">Coming soon</span></p></div>
+        <div class="speaker-grid">
+          <article class="speaker reveal"><img src="public/images/shantanu.webp" alt="Shantanu Deshpande" loading="lazy"><div class="speaker-copy"><span>Founder & CEO · Bombay Shaving Company</span><h3>Shantanu Deshpande</h3><p>MES speaker archive</p></div></article>
+          <article class="speaker reveal"><img src="public/images/sahiba.webp" alt="Sahiba Bali" loading="lazy"><div class="speaker-copy"><span>Actor & content creator</span><h3>Sahiba Bali</h3><p>MES speaker archive</p></div></article>
+          <article class="speaker reveal"><img src="public/images/gaurav.webp" alt="Gaurav Taneja" loading="lazy"><div class="speaker-copy"><span>YouTuber & entrepreneur · Flying Beast</span><h3>Gaurav Taneja</h3><p>MES speaker archive</p></div></article>
+          <article class="speaker reveal"><img src="public/images/parul.webp" alt="Parul Gulati" loading="lazy"><div class="speaker-copy"><span>Founder · Nish Hair</span><h3>Parul Gulati</h3><p>MES speaker archive</p></div></article>
+          <article class="speaker reveal"><img src="public/images/ankur.webp" alt="Ankur Warikoo" loading="lazy"><div class="speaker-copy"><span>Entrepreneur & author · WebVeda</span><h3>Ankur Warikoo</h3><p>MES speaker archive</p></div></article>
+        </div>
+        <p class="archive-note">Speaker portraits and archive details from MES 2026. 2027 guests are not yet confirmed.</p>
+      </div>
+    </section>
+    <div class="pixel-divider" data-tone="leaf" aria-hidden="true"></div>
+
+    <section class="section events" id="events" data-guide-step="5">
+      <div class="section-wrap">
+        <div class="events-head reveal"><div><p class="eyebrow">Along the branches · where ideas meet action</p><h2 class="section-title">The work<br><em style="color:var(--gold2)">of building.</em></h2></div><p class="section-intro">A first look at the formats and challenges that bring the MES ecosystem together.</p></div>
+        <div class="filters" role="group" aria-label="Filter events"><button class="filter active" data-filter="all">All events</button><button class="filter" data-filter="flagship">Flagship</button><button class="filter" data-filter="summit">Summit</button><button class="filter" data-filter="competition">Competition</button></div>
+        <div class="event-grid">
+          <article class="event-card" data-category="summit"><div class="event-meta"><span>Summit</span><span>01</span></div><h3>Inauguration</h3><p>The opening gathering that sets the direction for the days of building ahead.</p><span class="event-arrow">↗</span></article>
+          <article class="event-card" data-category="flagship competition"><div class="event-meta"><span>Flagship · Competition</span><span>02</span></div><h3>Conceptiō Ideathon</h3><p>A focused sprint to explore a problem, test an idea and pitch a way forward.</p><span class="event-arrow">↗</span></article>
+          <article class="event-card" data-category="flagship competition"><div class="event-meta"><span>Flagship · Competition</span><span>03</span></div><h3>Pitch Tank</h3><p>Founders take the stage to present their venture to a panel of investors and builders.</p><span class="event-arrow">↗</span></article>
+          <article class="event-card" data-category="summit"><div class="event-meta"><span>Summit</span><span>04</span></div><h3>Innovation Mela</h3><p>A lively showcase of student ventures, prototypes and promising new work.</p><span class="event-arrow">↗</span></article>
+          <article class="event-card" data-category="competition"><div class="event-meta"><span>Competition</span><span>05</span></div><h3>Money Quest & Blind Spot</h3><p>Interactive challenges that put financial judgement, risk and investment decisions to the test.</p><span class="event-arrow">↗</span></article>
+          <article class="event-card" data-category="summit"><div class="event-meta"><span>Summit</span><span>06</span></div><h3>Innovation Policy Consortium</h3><p>A shared conversation on policy, governance and the systems that shape innovation.</p><span class="event-arrow">↗</span></article>
+          <article class="event-card" data-category="competition"><div class="event-meta"><span>Competition</span><span>07</span></div><h3>Postmortem & Case Maze</h3><p>Business case challenges built around analysis, clear thinking and persuasive strategy.</p><span class="event-arrow">↗</span></article>
+        </div>
+      </div>
+    </section>
+    <div class="pixel-divider" data-tone="leaf" aria-hidden="true"></div>
+
+    <section class="section timeline" id="timeline" data-guide-step="6">
+      <div class="section-wrap timeline-layout">
+        <div class="timeline-aside reveal"><p class="eyebrow">A branch through the summit</p><h2 class="section-title">From first<br>thought to<br><em style="color:var(--gold2)">what’s next.</em></h2><p class="section-intro">A multi-day meeting of ideas, people and possibility. The 2027 schedule and dates will be shared as they are confirmed.</p><a class="text-link" href="#faqs"><span>↓</span> Planning your visit</a></div>
+        <div class="timeline-list reveal">
+          <article class="timeline-item"><span class="timeline-date">BEFORE MES</span><div><h3>Open calls & ideation</h3><p>Submissions open for student ideas, startup showcases and flagship challenges.</p><span class="phase">The seed · dates to be announced · <span class="coming-soon">Coming soon</span></span></div></article>
+          <article class="timeline-item"><span class="timeline-date">DAY ONE</span><div><h3>Opening & first encounters</h3><p>Inauguration, opening keynotes and the first conversations across the ecosystem.</p><span class="phase">The ground · schedule to be announced · <span class="coming-soon">Coming soon</span></span></div></article>
+          <article class="timeline-item"><span class="timeline-date">DAY TWO</span><div><h3>Ideas in motion</h3><p>Workshops, Innovation Mela and the conversations that turn a spark into a plan.</p><span class="phase">The trunk · schedule to be announced · <span class="coming-soon">Coming soon</span></span></div></article>
+          <article class="timeline-item"><span class="timeline-date">DAY THREE</span><div><h3>Pitch, connect, celebrate</h3><p>Pitch Tank, final rounds, awards and a closing gathering for the community.</p><span class="phase">The canopy · schedule to be announced · <span class="coming-soon">Coming soon</span></span></div></article>
+        </div>
+      </div>
+    </section>
+    <div class="pixel-divider" data-tone="sun" aria-hidden="true"></div>
+
+    <section class="section pass-section" id="pass" data-guide-step="7">
+      <div class="section-wrap pass-layout">
+        <div class="pass-copy reveal"><p class="eyebrow">A place in the canopy · your MES pass</p><h2 class="section-title">One pass.<br><em style="color:var(--gold2)">A world of possibility.</em></h2><p class="section-intro">Be in the room for the ideas, people and experiences shaping the next decade.</p><ul class="pass-benefits"><li>Access to keynote and speaker sessions</li><li>Pitch Tank and Innovation Mela entry</li><li>Networking lounges and community events</li><li>10th edition keepsake and delegate experience</li></ul><a class="button" href="mailto:mes.support@manipal.edu?subject= MES%202027%20delegate%20pass" id="claimPass">Get pass updates <span aria-hidden="true">↗</span></a><p class="claim-note">Pass release, pricing and summit dates will be announced soon. <span class="coming-soon">Coming soon</span></p></div>
+        <div class="pass-card-wrap reveal"><div class="pass-card" id="passCard" aria-label="MES 2027 Nirmaan delegate pass preview"><div class="pass-top"><span class="pass-wordmark">MES 2027 / NIRMAAN</span><span class="crest">N</span></div><div class="pass-label">Manipal Entrepreneurship Summit · 10th edition</div><div class="pass-title">Delegate<br>All-Access</div><div class="pass-sub">A DECADE OF BUILDING · MANIPAL, INDIA</div><div class="pass-bottom"><span class="pass-date">DATES<br>TO BE ANNOUNCED<br>MIT MANIPAL</span><span class="qr" aria-label="Decorative QR pattern"></span></div></div></div>
+      </div>
+    </section>
+    <div class="pixel-divider" data-tone="cream" aria-hidden="true"></div>
+
+    <section class="section faq" id="faqs" data-guide-step="8">
+      <div class="section-wrap faq-layout">
+        <div class="reveal"><p class="eyebrow">A few things to know</p><h2 class="section-title">Questions<br>from the <em style="color:var(--gold2)">ground up.</em></h2><p class="section-intro">We’ll add confirmed 2027 details here as registration opens.</p></div>
+        <div class="faq-list reveal">
+          <details class="faq-item"><summary>Where will MES 2027 take place?</summary><p>The summit is hosted by E-Cell MIT Manipal at the Innovation Centre, MIT Road, Eshwar Nagar, Manipal, Karnataka 576104. Event access details will be shared closer to the summit.</p></details>
+          <details class="faq-item"><summary>When are the dates and schedule announced?</summary><p>The 2027 summit dates and detailed schedule have not been announced yet. Follow E-Cell MIT Manipal for confirmed updates.</p></details>
+          <details class="faq-item"><summary>Who can attend?</summary><p>MES brings together students, founders, alumni and people interested in entrepreneurship. Specific eligibility for individual competitions will be shared with their registrations.</p></details>
+          <details class="faq-item"><summary>What does the delegate pass include?</summary><p>Pass inclusions, pricing and registration will be confirmed when 2027 passes go live. The list above is a preview of the planned delegate experience.</p></details>
+          <details class="faq-item"><summary>Will accommodation be available?</summary><p>Accommodation information has not been published for 2027 yet. Check this page again as event arrangements are confirmed.</p></details>
+          <details class="faq-item"><summary>How can my organisation partner with MES?</summary><p>For partnership and sponsorship enquiries, contact E-Cell MIT Manipal through its official channels. Partner announcements will appear here as they are confirmed.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="section-wrap"><div class="footer-top"><div><div class="footer-brand">Nirmaan<span>.</span></div><p class="footer-copy">Ten years of building. A lifetime of what comes next.<br>Manipal Entrepreneurship Summit · 2027</p></div><div class="footer-links"><a href="#vision">Vision</a><a href="#speakers">Voices</a><a href="#events">Events</a><a href="#timeline">Timeline</a><a href="#pass">Pass</a><a href="#faqs">FAQs</a><a href="https://www.instagram.com/ecellmit/" target="_blank" rel="noreferrer">Instagram ↗</a></div></div><div class="footer-meta"><span>© 2027 E-CELL MIT MANIPAL · 10TH EDITION</span><span>MANIPAL, KARNATAKA, INDIA</span><a class="back-top" href="#home">Back to the beginning ↑</a></div></div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.27/dist/lenis.min.js"></script>
+  <script type="module">
+    import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js';
+    const gsap=window.gsap, ScrollTrigger=window.ScrollTrigger, Lenis=window.Lenis;
+    if(gsap&&ScrollTrigger)gsap.registerPlugin(ScrollTrigger);
+
+    const canvas = document.querySelector('#treeCanvas');
+    const mobileDevice=window.matchMedia('(max-width: 767px)').matches;
+    const stage = document.querySelector('#growthStage');
+    const story = document.querySelector('.growth-story');
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 100);
+    const renderer = new THREE.WebGLRenderer({canvas, alpha:true, antialias:!mobileDevice, powerPreference:'high-performance'});
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, mobileDevice?1.2:1.65));
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.22;
+    scene.fog = new THREE.FogExp2(0x07120f, 0.022);
+
+    scene.add(new THREE.HemisphereLight(0xb8c6a7, 0x1b1008, 2.05));
+    const moon = new THREE.DirectionalLight(0xd9e4c2, 2.8); moon.position.set(-5,9,7); scene.add(moon);
+    const rim = new THREE.PointLight(0xd8a95e, 26, 17); rim.position.set(2,5,3); scene.add(rim);
+    const fill = new THREE.PointLight(0x1f4a35, 15, 20); fill.position.set(-5,2,-2); scene.add(fill);
+    const turnPivot = new THREE.Group(); turnPivot.position.x=2; scene.add(turnPivot);
+    const tree = new THREE.Group(); turnPivot.add(tree);
+    const canopy = new THREE.Group(); tree.add(canopy);
+    const roots = new THREE.Group(); turnPivot.add(roots);
+    const ground = new THREE.Group(); turnPivot.add(ground);
+    const barkCanvas = document.createElement('canvas'); barkCanvas.width=256; barkCanvas.height=512;
+    const barkCtx=barkCanvas.getContext('2d');
+    const barkGrad=barkCtx.createLinearGradient(0,0,256,0); barkGrad.addColorStop(0,'#120d09');barkGrad.addColorStop(.25,'#3a2a1e');barkGrad.addColorStop(.5,'#493222');barkGrad.addColorStop(.72,'#2c2419');barkGrad.addColorStop(1,'#07120f');
+    barkCtx.fillStyle=barkGrad;barkCtx.fillRect(0,0,256,512);
+    for(let i=0;i<110;i++){const x=Math.random()*256,y=Math.random()*512; barkCtx.strokeStyle=`rgba(${i%3===0?'225,183,118':'20,13,8'},${.06+Math.random()*.2})`;barkCtx.lineWidth=.4+Math.random()*2;barkCtx.beginPath();barkCtx.moveTo(x,y);barkCtx.bezierCurveTo(x+(Math.random()-.5)*28,y+80,x+(Math.random()-.5)*26,y+260,x+(Math.random()-.5)*12,y+512);barkCtx.stroke()}
+    const barkTexture=new THREE.CanvasTexture(barkCanvas);barkTexture.wrapS=THREE.RepeatWrapping;barkTexture.wrapT=THREE.RepeatWrapping;barkTexture.colorSpace=THREE.SRGBColorSpace;
+    const barkMat=new THREE.MeshStandardMaterial({map:barkTexture,color:0x90704b,roughness:.92});
+    const leafMat=new THREE.MeshStandardMaterial({color:0x1f4a35,roughness:.88,side:THREE.DoubleSide});
+    const leafGeo=new THREE.SphereGeometry(1,7,5);
+    const leafCapacity=mobileDevice?1120:2100;const leafMesh=new THREE.InstancedMesh(leafGeo,leafMat,leafCapacity); leafMesh.instanceMatrix.setUsage(THREE.StaticDrawUsage); canopy.add(leafMesh);
+    const leafColors=[0x123326,0x1a3a2b,0x1f4a35,0x315b3c,0x416944,0x243c2b,0x627b4b];
+    const temp=new THREE.Object3D();let leafCount=0;
+    let seedRand=2837;const rand=()=>{seedRand=(seedRand*1664525+1013904223)>>>0;return seedRand/4294967296};
+
+    function tube(points,radiusStart,radiusEnd,material,segments=14,sides=7){
+      const curve=new THREE.CatmullRomCurve3(points);const frames=curve.computeFrenetFrames(segments,false);const vertices=[],normals=[],uvs=[],indices=[];
+      for(let i=0;i<=segments;i++){const t=i/segments,center=curve.getPointAt(t),radius=radiusStart*(1-t)+radiusEnd*t;for(let j=0;j<=sides;j++){const v=j/sides,angle=v*Math.PI*2;const normal=new THREE.Vector3().copy(frames.normals[i]).multiplyScalar(Math.cos(angle)).addScaledVector(frames.binormals[i],Math.sin(angle));vertices.push(center.x+normal.x*radius,center.y+normal.y*radius,center.z+normal.z*radius);normals.push(normal.x,normal.y,normal.z);uvs.push(v,t);if(i<segments&&j<sides){const a=i*(sides+1)+j,b=a+sides+1;indices.push(a,b,a+1,b,b+1,a+1)}}}
+      const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(vertices,3));geo.setAttribute('normal',new THREE.Float32BufferAttribute(normals,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uvs,2));geo.setIndex(indices);geo.computeVertexNormals();return new THREE.Mesh(geo,material);
+    }
+    function addBranch(start, direction, length, radius, depth, group=tree){
+      const dir=direction.clone().normalize();const side=new THREE.Vector3().crossVectors(dir,new THREE.Vector3(rand()-.5,.7,rand()-.5)).normalize();
+      const middle=start.clone().addScaledVector(dir,length*.53).addScaledVector(side,(rand()-.5)*length*.16);
+      const end=start.clone().addScaledVector(dir,length).addScaledVector(side,(rand()-.5)*length*.22);
+      const points=[start.clone(),middle,end];group.add(tube(points,radius,Math.max(.012,radius*.16),barkMat,Math.max(8,Math.round(length*3)),7));
+      if(depth===0){for(let i=0;i<9;i++){if(leafCount>=leafCapacity-2)break;const pos=end.clone().add(new THREE.Vector3((rand()-.5)*.58,(rand()-.5)*.48,(rand()-.5)*.6));temp.position.copy(pos);temp.rotation.set(rand()*Math.PI,rand()*Math.PI,rand()*Math.PI);temp.scale.set(.045+rand()*.045,.09+rand()*.1,.025+rand()*.025);temp.updateMatrix();leafMesh.setMatrixAt(leafCount,temp.matrix);leafMesh.setColorAt(leafCount,new THREE.Color(leafColors[Math.floor(rand()*leafColors.length)]));leafCount++}return end;}
+      const count=depth===2?2:2;for(let i=0;i<count;i++){const upward=new THREE.Vector3((rand()-.5)*1.1,.48+rand()*.65,(rand()-.5)*.95);addBranch(end,dir.clone().add(upward).normalize(),length*(.54+rand()*.17),radius*.56,depth-1,group)}return end;
+    }
+    const birdGroup=new THREE.Group();canopy.add(birdGroup);const birdMaterial=new THREE.MeshStandardMaterial({color:0x17221b,roughness:.8});
+    for(const [birdX,birdY,birdZ] of [[-2.7,6.35,.9],[-1.15,7.65,.55],[2.75,6.4,.35]]){const bird=new THREE.Group();bird.position.set(birdX,birdY,birdZ);const body=new THREE.Mesh(new THREE.SphereGeometry(.085,10,7),birdMaterial);body.scale.set(.65,.58,1.5);bird.add(body);bird.add(tube([new THREE.Vector3(0,.025,0),new THREE.Vector3(-.17,.15,0),new THREE.Vector3(-.36,.13,0)],.045,.006,birdMaterial,8,5));bird.add(tube([new THREE.Vector3(0,.025,0),new THREE.Vector3(.17,.15,0),new THREE.Vector3(.36,.13,0)],.045,.006,birdMaterial,8,5));bird.userData={baseX:birdX,baseY:birdY,baseZ:birdZ,phase:rand()*Math.PI*2};birdGroup.add(bird)}
+    const fruitGroup=new THREE.Group();canopy.add(fruitGroup);const fruitPalette=[0xc2453b,0xb68142,0x536d43,0xc08b4d,0x3a2a1e,0x9b8b60];
+    for(const [fruitX,fruitY,fruitZ] of [[-2.4,5.2,1.05],[-1.45,6.65,1.15],[-.5,4.55,1.38],[.45,6.9,1.2],[1.45,5.45,1.3],[2.35,6.15,.82],[.25,4.85,-1.12],[-1.75,5.8,-.95]]){const fruit=new THREE.Group();fruit.position.set(fruitX,fruitY,fruitZ);const fruitBody=new THREE.Mesh(new THREE.SphereGeometry(.105,12,10),new THREE.MeshStandardMaterial({color:fruitPalette[Math.floor(rand()*fruitPalette.length)],roughness:.58}));fruitBody.scale.set(.88,1.15,.86);fruit.add(fruitBody);const fruitStem=tube([new THREE.Vector3(0,.09,0),new THREE.Vector3(.012,.18,0),new THREE.Vector3(.045,.22,0)],.018,.008,barkMat,5,5);fruit.add(fruitStem);const fruitLeaf=new THREE.Mesh(new THREE.SphereGeometry(.06,7,5),new THREE.MeshStandardMaterial({color:0x1f4a35,roughness:.8}));fruitLeaf.scale.set(1.5,.24,.62);fruitLeaf.position.set(.08,.17,0);fruitLeaf.rotation.z=-.35;fruit.add(fruitLeaf);fruitGroup.add(fruit)}
+    const canopyLight=new THREE.PointLight(0xf5f0e1,0,8);canopyLight.position.set(0,5.8,1.6);canopy.add(canopyLight);
+    const trunkPoints=[new THREE.Vector3(0,0,0),new THREE.Vector3(-.16,1.55,.02),new THREE.Vector3(.13,3.4,-.09),new THREE.Vector3(-.04,5.1,0),new THREE.Vector3(.2,6.85,-.08),new THREE.Vector3(.13,8.1,-.02)];
+    const trunk=tube(trunkPoints,.42,.045,barkMat,52,11);tree.add(trunk);
+    for(let tier=0;tier<7;tier++){
+      const y=1.3+tier*.91;const spread=1.65+(tier*.16);const count=tier<2?3:4;
+      for(let b=0;b<count;b++){const angle=(Math.PI*2*b/count)+tier*.84;const start=new THREE.Vector3(Math.sin(angle)*.06,y,Math.cos(angle)*.06);const dir=new THREE.Vector3(Math.sin(angle)*(.75+rand()*.35),.52+rand()*.24,Math.cos(angle)*(.72+rand()*.3));const tip=addBranch(start,dir,spread*(1-tier*.047),.17-tier*.014,2,tree);for(let j=0;j<4;j++){const cluster=new THREE.Vector3(tip.x+(rand()-.5)*1.35,tip.y+(rand()-.5)*1.1,tip.z+(rand()-.5)*1.25);addBranch(tip,cluster.clone().sub(tip),.72+rand()*.55,.045,0,canopy)}}
+    }
+    for(let i=0;i<14;i++){const angle=2*Math.PI*i/14;const start=new THREE.Vector3(Math.sin(angle)*.12,-.07,Math.cos(angle)*.12);const dir=new THREE.Vector3(Math.sin(angle),-.28-rand()*.25,Math.cos(angle));addBranch(start,dir,1.55+rand()*1.2,.18,2,roots)}
+    leafMesh.count=leafCount;leafMesh.instanceMatrix.needsUpdate=true;if(leafMesh.instanceColor)leafMesh.instanceColor.needsUpdate=true;
+    const leafMaterialColors=[0x123326,0x1a3a2b,0x1f4a35,0x315b3c,0x416944];
+    const clusters=[[-2.05,5.45,0,1.6,1.12,1.45],[-.85,6.15,.12,1.48,1.4,1.42],[.65,6.1,-.15,1.55,1.38,1.48],[1.95,5.48,0,1.56,1.18,1.4],[-1.3,4.8,.05,1.35,1.05,1.4],[.3,5.05,.3,1.5,1.24,1.48],[1.33,4.67,-.1,1.2,1.06,1.22],[0,7.05,0,1.3,1.12,1.3]];
+    for(const [cx,cy,cz,rx,ry,rz] of clusters){for(let n=0;n<86&&leafCount<leafCapacity;n++){const u=rand()*Math.PI*2,v=Math.acos(2*rand()-1);const x=cx+rx*Math.sin(v)*Math.cos(u),y=cy+ry*Math.cos(v),z=cz+rz*Math.sin(v)*Math.sin(u);temp.position.set(x,y,z);temp.rotation.set(rand()*2,rand()*Math.PI,rand()*2);temp.scale.set(.07+rand()*.085,.13+rand()*.15,.045+rand()*.07);temp.updateMatrix();leafMesh.setMatrixAt(leafCount,temp.matrix);leafMesh.setColorAt(leafCount,new THREE.Color(leafMaterialColors[Math.floor(rand()*leafMaterialColors.length)]));leafCount++}}
+    leafMesh.count=leafCount;leafMesh.instanceMatrix.needsUpdate=true;if(leafMesh.instanceColor)leafMesh.instanceColor.needsUpdate=true;
+
+    const soilMat=new THREE.MeshStandardMaterial({color:0x3a2a1e,roughness:1});
+    const soilTopMat=new THREE.MeshStandardMaterial({color:0x1a3a2b,roughness:1});
+    const dirtCanvas=document.createElement('canvas');dirtCanvas.width=512;dirtCanvas.height=256;const dctx=dirtCanvas.getContext('2d');dctx.fillStyle='#120d09';dctx.fillRect(0,0,512,256);for(let i=0;i<9500;i++){const r=rand()*2.3;dctx.fillStyle=`rgba(${rand()>.5?'58,42,30':'18,13,9'},${.08+rand()*.24})`;dctx.beginPath();dctx.ellipse(rand()*512,rand()*256,r*1.8,r,rand()*Math.PI,0,Math.PI*2);dctx.fill()}const dirtTexture=new THREE.CanvasTexture(dirtCanvas);dirtTexture.wrapS=dirtTexture.wrapT=THREE.RepeatWrapping;dirtTexture.repeat.set(2,1);dirtTexture.colorSpace=THREE.SRGBColorSpace;soilMat.map=dirtTexture;
+    const soilWall=new THREE.Mesh(new THREE.BoxGeometry(10,.055,.8),new THREE.MeshStandardMaterial({color:0x1a3a2b,roughness:1}));soilWall.position.set(0,-.06,1.8);ground.add(soilWall);
+    const cutaway=new THREE.Mesh(new THREE.BoxGeometry(10,4.15,.62),soilMat);cutaway.position.set(0,-2.13,-2.05);ground.add(cutaway);
+    const soilTop=new THREE.Mesh(new THREE.CylinderGeometry(4.35,4.2,.24,72),soilTopMat);soilTop.position.y=-.08;ground.add(soilTop);
+    const soilDisk=new THREE.Mesh(new THREE.CylinderGeometry(4.5,4.25,.12,72),new THREE.MeshStandardMaterial({color:0x3a2a1e,roughness:1}));soilDisk.position.y=-.23;ground.add(soilDisk);
+    const decadeRings=[];for(let edition=1;edition<=10;edition++){const ringMaterial=new THREE.MeshBasicMaterial({color:edition===10?0xf0b24a:0x3a2a1e,transparent:true,opacity:.035});const decadeRing=new THREE.Mesh(new THREE.TorusGeometry(.38+edition*.36,.009,5,96),ringMaterial);decadeRing.rotation.x=-Math.PI/2;decadeRing.position.y=.055+edition*.001;decadeRing.userData.edition=edition;ground.add(decadeRing);decadeRings.push(decadeRing)}
+    const impactMaterial=new THREE.MeshBasicMaterial({color:0xe5bd73,transparent:true,opacity:0});const impactRing=new THREE.Mesh(new THREE.TorusGeometry(.38,.016,6,56),impactMaterial);impactRing.rotation.x=-Math.PI/2;impactRing.position.set(0,.075,1.6);ground.add(impactRing);
+    const seed=new THREE.Group();turnPivot.add(seed);const seedMesh=new THREE.Mesh(new THREE.SphereGeometry(.22,20,14),new THREE.MeshStandardMaterial({color:0xb9853e,metalness:.43,roughness:.28,emissive:0x774516,emissiveIntensity:.42}));seedMesh.scale.set(.7,1,.62);seed.add(seedMesh);const seedGlow=new THREE.PointLight(0xe3ae57,4.5,3.5);seed.add(seedGlow);seedGlow.position.set(0,.2,0);
+    const grassMat=new THREE.MeshStandardMaterial({color:0x1f4a35,roughness:.8});for(let i=0;i<60;i++){const a=rand()*Math.PI*2,r=.35+rand()*3.65;const blade=new THREE.Mesh(new THREE.ConeGeometry(.018,.12+rand()*.15,4),grassMat);blade.position.set(Math.cos(a)*r,.02,Math.sin(a)*r);blade.rotation.z=(rand()-.5)*.35;ground.add(blade)}
+    const stars=new THREE.BufferGeometry(),starPositions=[];for(let i=0;i<320;i++)starPositions.push((rand()-.5)*28,rand()*17-1,-9-rand()*11);stars.setAttribute('position',new THREE.Float32BufferAttribute(starPositions,3));const starField=new THREE.Points(stars,new THREE.PointsMaterial({color:0xc8b987,size:.025,transparent:true,opacity:.5}));scene.add(starField);
+    const emberGroup=new THREE.Group();scene.add(emberGroup);for(let i=0;i<48;i++){const ember=new THREE.Mesh(new THREE.SphereGeometry(.018+rand()*.018,6,5),new THREE.MeshBasicMaterial({color:i%3===0?0xe8bb6e:0x987244,transparent:true,opacity:.4+rand()*.4}));ember.position.set((rand()-.5)*13,rand()*9-1,(rand()-.5)*5-1);ember.userData={y:ember.position.y,speed:.12+rand()*.3};emberGroup.add(ember)}
+
+    const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let progress=0,targetProgress=0,width=innerWidth,height=innerHeight,userTurn=0,userTilt=0,dragging=false,lastPointerX=0,lastPointerY=0,explorationStarted=false,storyActive=true;
+    function resize(){width=canvas.clientWidth;height=canvas.clientHeight;renderer.setSize(width,height,false);camera.aspect=width/height;camera.updateProjectionMatrix()}
+    window.addEventListener('resize',resize);resize();
+    const branchLinks=[...document.querySelectorAll('.branch-link')];
+    function placeBranchLinks(){
+      const mobile=width<=767;
+      camera.updateMatrixWorld(true);turnPivot.updateMatrixWorld(true);
+      branchLinks.forEach((link,index)=>{
+        const anchor=new THREE.Vector3(Number(link.dataset.x),Number(link.dataset.y),Number(link.dataset.z));turnPivot.localToWorld(anchor);anchor.project(camera);
+        let screenX=THREE.MathUtils.clamp((anchor.x*.5+.5)*width,mobile?54:75,width-(mobile?54:75));let screenY=(-anchor.y*.5+.5)*height;
+        if(mobile){screenX=width*(index%2===0?.27:.73);screenY=height*(.47+Math.floor(index/2)*.075)}else screenY=THREE.MathUtils.clamp(screenY,115,height-75);
+        link.style.left=`${screenX}px`;link.style.top=`${screenY}px`;
+      });
+    }
+    canvas.addEventListener('pointerdown',event=>{dragging=true;lastPointerX=event.clientX;lastPointerY=event.clientY;canvas.setPointerCapture(event.pointerId)});
+    canvas.addEventListener('pointermove',event=>{if(!dragging)return;const deltaX=event.clientX-lastPointerX;const deltaY=event.clientY-lastPointerY;if(Math.abs(deltaX)>Math.abs(deltaY)*.7)userTurn=THREE.MathUtils.clamp(userTurn+deltaX*.008,-1.7,1.7);else userTilt=THREE.MathUtils.clamp(userTilt+deltaY*.0025,-.18,.18);lastPointerX=event.clientX;lastPointerY=event.clientY;if(reduceMotion){turnPivot.rotation.y=userTurn;turnPivot.rotation.x=userTilt;placeBranchLinks();renderer.render(scene,camera)}});
+    const stopDragging=()=>{dragging=false};canvas.addEventListener('pointerup',stopDragging);canvas.addEventListener('pointercancel',stopDragging);
+    canvas.addEventListener('dblclick',()=>{userTurn=0;userTilt=0;if(reduceMotion){turnPivot.rotation.set(0,0,0);placeBranchLinks();renderer.render(scene,camera)}});
+    const stageText=[
+      ["Ideas don't<br>build themselves.<br><em>We do.</em>",'Ten years of giving good ideas the ground, people and belief to grow.','THE SEED'],
+      ['Follow what<br>holds us<br><em>together.</em>','Below every growing idea is a network of people, partners and belief.','THE ROOTS'],
+      ['A decade,<br>built one ring<br><em>at a time.</em>','Move up the trunk: explore ten years of building and the Nirmaan vision.','THE TRUNK'],
+      ['Step into<br>the living<br><em>canopy.</em>','Follow a branch to the people, events and moments shaping MES 2027.','THE CANOPY']
+    ];
+    const chapters=[
+      {slug:'seed',start:0,end:1/9,name:'Seed',title:'Every forest begins somewhere.',line:'A single idea. A little courage. Room to take root.',href:'#home'},
+      {slug:'roots',start:1/9,end:2/9,name:'Roots',title:'Strong roots hold an ecosystem.',line:'Partners and sponsors help new ideas find steady ground.',href:'#roots'},
+      {slug:'trunk',start:2/9,end:3/9,name:'Trunk',title:'Ten editions. One living ecosystem.',line:'Move through the rings of a decade of building.',href:'#decade'},
+      {slug:'vision',start:3/9,end:4/9,name:'Vision',title:'Three branches, one shared future.',line:'Explore ideation, incubation and scale through Nirmaan.',href:'#vision'},
+      {slug:'voices',start:4/9,end:5/9,name:'Voices',title:'Founders, makers and storytellers.',line:'Explore the MES speaker archive; the 2027 lineup is coming soon.',href:'#speakers'},
+      {slug:'events',start:5/9,end:6/9,name:'Events',title:'Where ideas meet the real world.',line:'Find the challenges, conversations and showcases at MES.',href:'#events'},
+      {slug:'timeline',start:6/9,end:7/9,name:'Timeline',title:'The moments that shape a summit.',line:'Follow the summit sequence as details are announced.',href:'#timeline'},
+      {slug:'pass',start:7/9,end:8/9,name:'Pass',title:'Your place in the next chapter.',line:'Preview the delegate experience; release details are coming soon.',href:'#pass'},
+      {slug:'faqs',start:8/9,end:1,name:'FAQs',title:'Answers from root to canopy.',line:'Find practical details for joining the summit.',href:'#faqs'}
+    ];
+    const romanEditions=['I','II','III','IV','V','VI','VII','VIII','IX','X'];
+    const depthLayers=[...document.querySelectorAll('.depth-layer')];
+    let activeStage=-1,activeChapter=-1;
+    function updateDepthLayers(p){
+      const cameraZ=p*1450,focal=680;
+      depthLayers.forEach(layer=>{
+        const depth=Number(layer.dataset.depth),start=Number(layer.dataset.start),end=Number(layer.dataset.end),distance=depth-cameraZ;
+        const scale=THREE.MathUtils.clamp(focal/Math.max(distance,170),.62,4.2);
+        const x0=Number(layer.dataset.x||0),x=x0*scale,y=-(p-start)*34;
+        const enter=THREE.MathUtils.smoothstep(p,start,start+.065),leave=1-THREE.MathUtils.smoothstep(p,end-.075,end);
+        const near=THREE.MathUtils.clamp((distance-80)/220,0,1);
+        layer.style.transform=`translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0) scale(${scale.toFixed(3)})`;
+        layer.style.opacity=(Math.min(enter,leave)*near*.72).toFixed(3);
+      });
+    }
+    function updateStory(p){
+      p=THREE.MathUtils.clamp(p,0,1);
+      const chapterIndex=Math.max(0,chapters.findIndex((chapter,index)=>p>=chapter.start&&(p<chapter.end||index===chapters.length-1)));
+      const nextStage=p<.14?0:p<.34?1:p<.59?2:3;
+      if(nextStage!==activeStage){
+        activeStage=nextStage;stage.dataset.stage=String(nextStage);
+        document.querySelector('#storyTitle').innerHTML=stageText[nextStage][0];
+        document.querySelector('#storyDek').textContent=stageText[nextStage][1];
+      }
+      if(chapterIndex!==activeChapter){
+        activeChapter=chapterIndex;const chapter=chapters[chapterIndex];stage.dataset.scrollDepth=chapter.slug;
+        document.querySelector('#chapterLabel').textContent=`${chapter.name.toUpperCase()} · ${String(chapterIndex+1).padStart(2,'0')} / ${String(chapters.length).padStart(2,'0')}`;
+        document.querySelector('#chapterTitle').textContent=chapter.title;
+        document.querySelector('#chapterLine').textContent=chapter.line;
+        const chapterLink=document.querySelector('#chapterLink');chapterLink.href=chapter.href;chapterLink.setAttribute('aria-label',`Open ${chapter.name} chapter`);
+        document.querySelector('#sceneNumber').textContent=String(chapterIndex+1).padStart(2,'0');
+        document.querySelector('#sceneLabel').textContent=chapter.name.toUpperCase();
+        if(storyActive&&typeof setGuideStep==='function')setGuideStep(chapterIndex);if(gsap&&!reduceMotion&&explorationStarted)gsap.fromTo(document.querySelector('#chapterCaption'),{autoAlpha:0,y:12},{autoAlpha:1,y:0,duration:.3,overwrite:true});
+      }
+      const editionCounter=document.querySelector('#journeyEdition'),trunkChapter=chapters[2];
+      const inTrunk=p>=trunkChapter.start&&p<trunkChapter.end;editionCounter.hidden=!inTrunk;
+      if(inTrunk){const edition=Math.min(9,Math.floor((p-trunkChapter.start)/(trunkChapter.end-trunkChapter.start)*10));editionCounter.querySelector('b').textContent=romanEditions[edition]}      document.querySelector('#sceneProgress').style.width=`${Math.max(8,p*100)}%`;
+      const caption=document.querySelector('#chapterCaption');caption.classList.toggle('visible',explorationStarted&&p>.004&&!reduceMotion);
+    }
+    const clock=new THREE.Clock();
+    function frame(){
+      const dt=Math.min(clock.getDelta(),.04),elapsed=reduceMotion?0:clock.elapsedTime;
+      progress=THREE.MathUtils.damp(progress,targetProgress,reduceMotion?20:4.4,dt);
+      const autoGrowth=reduceMotion?1:THREE.MathUtils.smoothstep(THREE.MathUtils.clamp((elapsed-.55)/6.7,0,1),0,1);
+      const p=explorationStarted?progress:0;updateStory(p);stage.dataset.immersive=String(progress>.3);
+      const gatewayPulse=Math.exp(-Math.pow((progress-.72)/.075,2));stage.style.setProperty('--gateway-glow',(gatewayPulse*.2).toFixed(3));
+      const burstIn=THREE.MathUtils.smoothstep(progress,.73,.79),burstOut=1-THREE.MathUtils.smoothstep(progress,.83,.88),burst=burstIn*burstOut;
+      const passIn=THREE.MathUtils.smoothstep(progress,.79,.86),passOut=1-THREE.MathUtils.smoothstep(progress,.91,.97);
+      stage.style.setProperty('--pass-scale',(0.26+burst*2.45).toFixed(3));stage.style.setProperty('--pass-burst-opacity',(burst*.85).toFixed(3));stage.style.setProperty('--pass-card-opacity',(passIn*passOut).toFixed(3));stage.style.setProperty('--pass-card-scale',(0.88+passIn*.12).toFixed(3));
+      updateDepthLayers(progress);
+      const turn=explorationStarted?THREE.MathUtils.smoothstep(progress,.035,.35):autoGrowth;
+      const canopyGrowth=reduceMotion?1:THREE.MathUtils.smoothstep(autoGrowth,.35,.9),rootGrowth=reduceMotion?1:THREE.MathUtils.smoothstep(autoGrowth,.08,.48);
+      const rootsPass=THREE.MathUtils.smoothstep(progress,.12,.38),trunkPass=THREE.MathUtils.smoothstep(progress,.38,.7),canopyPass=THREE.MathUtils.smoothstep(progress,.68,.98),cameraCenterX=width<=767?2:.8;
+      if(explorationStarted){camera.position.set(cameraCenterX-rootsPass*.65+trunkPass*1.05+canopyPass*.35,3+rootsPass+trunkPass*3.1+canopyPass*.65,15.4-rootsPass*8.4-trunkPass*1.1-canopyPass*5.2);camera.lookAt(cameraCenterX-rootsPass*.3+trunkPass*.45+canopyPass*.25,2.15-rootsPass*1.8+trunkPass*4+canopyPass*.35,-canopyPass);camera.fov=42-rootsPass*2-trunkPass*4-canopyPass*7}
+      else{camera.position.set(cameraCenterX,18.5-autoGrowth*15.5,4.6+autoGrowth*10.8);camera.lookAt(cameraCenterX,2.15,0);camera.fov=43-autoGrowth}
+      camera.updateProjectionMatrix();scene.fog.density=.022+progress*.014;
+      tree.scale.setScalar((.04+autoGrowth*.96)*(1+progress*.38));tree.position.y=-.35+autoGrowth*.35;
+      canopy.scale.setScalar((.05+canopyGrowth*.95)*(1+progress*.22));canopy.visible=canopyGrowth>.025;roots.scale.set(1,rootGrowth,1);roots.visible=rootGrowth>.025;
+      ground.children[1].visible=turn>.18;ground.children[0].visible=turn>.08;ground.children[2].visible=true;
+      const fall=reduceMotion?1:THREE.MathUtils.clamp((elapsed-.4)/1.35,0,1),dropPhase=THREE.MathUtils.clamp(fall/.82,0,1),dropEase=1-Math.pow(1-dropPhase,3),bouncePhase=THREE.MathUtils.clamp((fall-.82)/.18,0,1);
+      const seedY=fall<.82?2.45*(1-dropEase)+.1:.1+Math.sin(bouncePhase*Math.PI)*.22*(1-bouncePhase),seedRise=Math.max(THREE.MathUtils.smoothstep(progress,.02,.13),THREE.MathUtils.smoothstep(autoGrowth,.15,.36));
+      seed.position.set(0,progress<.08&&autoGrowth<.22?seedY:.08,1.6);seed.scale.setScalar(Math.max(.01,1-seedRise));seed.rotation.z=fall<.82?(1-dropEase)*.8:.8*(1-bouncePhase);seedGlow.intensity=reduceMotion?3.8:3.8+Math.sin(elapsed*3.2)*.85;
+      const impactPulse=reduceMotion?0:Math.exp(-Math.pow((elapsed-1.75)/.38,2));impactRing.scale.setScalar(.55+impactPulse*3.3);impactMaterial.opacity=impactPulse*.72;
+      for(const decadeRing of decadeRings){const editionProgress=(decadeRing.userData.edition-1)/10,ringReveal=THREE.MathUtils.smoothstep(explorationStarted?progress:autoGrowth,editionProgress,editionProgress+.13);decadeRing.material.opacity=.035+ringReveal*(decadeRing.userData.edition===10?.3:.12)}
+      const birdReveal=THREE.MathUtils.smoothstep(canopyGrowth,.2,.65);birdGroup.visible=birdReveal>.015;birdGroup.scale.setScalar(.12+birdReveal*.88);
+      for(const bird of birdGroup.children){const phase=elapsed*.65+bird.userData.phase;bird.position.set(bird.userData.baseX+(reduceMotion?0:Math.sin(phase)*.18),bird.userData.baseY+(reduceMotion?0:Math.sin(phase*1.4)*.12),bird.userData.baseZ+(reduceMotion?0:Math.cos(phase)*.12));bird.rotation.z=reduceMotion?0:Math.sin(phase)*.035}
+      const fruitReveal=THREE.MathUtils.smoothstep(progress,.42,.76)*canopyGrowth;fruitGroup.visible=fruitReveal>.025;fruitGroup.scale.setScalar(.08+fruitReveal*.92);canopyLight.intensity=canopyGrowth*(1+progress*8);
+      turnPivot.rotation.y=userTurn+(reduceMotion?0:canopyPass*.14+Math.sin(elapsed*.12)*.018);turnPivot.rotation.x=userTilt;
+      tree.rotation.y=reduceMotion?0:Math.sin(elapsed*.12)*.025;canopy.rotation.y=reduceMotion?0:Math.sin(elapsed*.18)*.014;
+      if(!reduceMotion)for(const ember of emberGroup.children){ember.position.y+=ember.userData.speed*dt;if(ember.position.y>9)ember.position.y=-1;ember.position.x+=Math.sin(elapsed+ember.position.y)*dt*.04}
+      placeBranchLinks();renderer.render(scene,camera);
+    }    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    const growthGuide=document.querySelector('#growthGuide');const guideLinks=[...document.querySelectorAll('[data-guide-link]')];const guideCaptions=['Begin with the seed.','Find sponsors and partners in the roots.','Climb the trunk through a decade of building.','Explore the Nirmaan vision.','Meet the people in the canopy.','Find the events growing here.','Follow the summit timeline.','Take your place at MES.','Find answers among the branches.'];
+    function setGuideStep(step){step=THREE.MathUtils.clamp(step,0,guideLinks.length-1);growthGuide.dataset.activeStep=String(step);growthGuide.style.setProperty('--guide-scale',String(step/(guideLinks.length-1)));document.querySelector('#guideCount').textContent=`${String(step+1).padStart(2,'0')} / ${String(guideLinks.length).padStart(2,'0')}`;document.querySelector('#guideCurrent').textContent=guideCaptions[step];guideLinks.forEach((link,index)=>{link.classList.toggle('is-complete',index<step);if(index===step)link.setAttribute('aria-current','step');else link.removeAttribute('aria-current')})}
+    setGuideStep(0);
+    const guideObserver=new IntersectionObserver(entries=>{const current=entries.filter(entry=>entry.isIntersecting).sort((first,second)=>Math.abs(first.boundingClientRect.top-innerHeight*.5)-Math.abs(second.boundingClientRect.top-innerHeight*.5))[0];if(current)setGuideStep(Number(current.target.dataset.guideStep))},{rootMargin:'-42% 0px -42% 0px',threshold:0});document.querySelectorAll('[data-guide-step]').forEach(section=>guideObserver.observe(section));
+    let homeVisible=true;const syncGuideVisibility=()=>growthGuide.classList.toggle('visible',!homeVisible||targetProgress>.04);const guideVisibility=new IntersectionObserver(entries=>entries.forEach(entry=>{homeVisible=entry.isIntersecting;syncGuideVisibility()}),{threshold:0});guideVisibility.observe(document.querySelector('#home'));window.addEventListener('scroll',syncGuideVisibility,{passive:true});
+    const editionButtons=[...document.querySelectorAll('.edition-ring')];
+    editionButtons.forEach((button,index)=>{const angle=-Math.PI/2+index*Math.PI*2/editionButtons.length;button.style.left=`${50+Math.cos(angle)*41}%`;button.style.top=`${50+Math.sin(angle)*41}%`;button.setAttribute('aria-pressed',String(index===9));button.addEventListener('click',()=>{const edition=index+1;const roman=romanEditions[index];document.querySelector('#editionMark').textContent=roman;document.querySelector('#editionIndex').textContent=`${String(edition).padStart(2,'0')} / 10`;document.querySelector('#editionCaption').textContent=`EDITION ${roman} / ${edition===10?'THE NEXT RING':'A LIVING DECADE'}`;document.querySelector('#editionHeadline').innerHTML=edition===10?'Ten editions.<br>One living ecosystem.':'Another ring takes shape.';document.querySelector('#editionDescription').textContent=edition===10?'Each edition adds a ring of ideas, builders and possibility. Nirmaan marks the tenth—and opens the ground for what comes next.':'Every edition adds another layer of people, ideas and possibility to the same living ecosystem.';editionButtons.forEach((candidate,candidateIndex)=>candidate.setAttribute('aria-pressed',String(candidateIndex===index)))})});
+    document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(item=>item.classList.remove('active'));btn.classList.add('active');const filter=btn.dataset.filter;document.querySelectorAll('.event-card').forEach(card=>card.hidden=filter!=='all'&&!card.dataset.category.split(' ').includes(filter))}));
+    const passCard=document.querySelector('#passCard');passCard.addEventListener('pointermove',event=>{const rect=passCard.getBoundingClientRect();const x=(event.clientX-rect.left)/rect.width-.5;const y=(event.clientY-rect.top)/rect.height-.5;passCard.style.transform=`rotateY(${x*13}deg) rotateX(${-y*12}deg)`});passCard.addEventListener('pointerleave',()=>passCard.style.transform='rotateY(0) rotateX(0)');
+    const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('#navLinks');toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close navigation':'Open navigation')});nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false')}));
+    const pixelDividers=[...document.querySelectorAll('.pixel-divider')];
+    const dividerColors={soil:['#3a2a1e','#0e1f19'],bark:['#3a2a1e','#123326'],canopy:['#123326','#1f4a35'],leaf:['#1f4a35','#0e1f19'],sun:['#1f4a35','#f4ecd8'],cream:['#f4ecd8','#07120f']};
+    let pixelSeed=2027;const pixelRandom=()=>{pixelSeed=(pixelSeed*1664525+1013904223)>>>0;return pixelSeed/4294967296};
+    pixelDividers.forEach(divider=>{
+      const tiles=Array.from({length:mobileDevice?30:52},()=>{const tile=document.createElement('i');tile.className='pixel-tile';tile.style.setProperty('--tile-height',`${18+Math.round(pixelRandom()*78)}%`);tile.style.opacity=(.42+pixelRandom()*.48).toFixed(2);divider.append(tile);return tile});
+      if(gsap&&ScrollTrigger&&!reduceMotion){const colors=dividerColors[divider.dataset.tone]||dividerColors.bark;gsap.to(tiles,{yPercent:-125,opacity:0,backgroundColor:colors[1],stagger:{each:.008,from:'random'},ease:'none',scrollTrigger:{trigger:divider,start:'top 95%',end:'bottom 22%',scrub:.35}})}
+    });
+    if(gsap&&ScrollTrigger&&!reduceMotion){
+      document.querySelectorAll('.stat strong').forEach(strong=>{
+        const original=strong.innerHTML,match=original.match(/(\d[\d,]*)/);if(!match)return;const target=Number(match[0].replace(/,/g,''));const counter={value:0};
+        gsap.to(counter,{value:target,duration:1.35,ease:'power2.out',scrollTrigger:{trigger:strong,start:'top 86%',once:true},onUpdate:()=>{strong.innerHTML=original.replace(match[0],Math.round(counter.value).toLocaleString('en-US'))}});
+      });
+    }
+    if(!reduceMotion&&gsap&&ScrollTrigger){
+      if(Lenis){const lenis=new Lenis({duration:1.05,smoothWheel:true,syncTouch:false,anchors:true});window.nirmaanLenis=lenis;lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(time=>lenis.raf(time*1000));gsap.ticker.lagSmoothing(0)}
+      const cameraProgress={value:0};
+      gsap.to(cameraProgress,{value:1,ease:'none',scrollTrigger:{trigger:story,start:'top top',end:()=>`+=${Math.round(innerHeight*(mobileDevice?5.5:8))}`,pin:stage,pinSpacing:true,scrub:.25,invalidateOnRefresh:true,onUpdate:self=>{targetProgress=self.progress;explorationStarted=self.progress>.004;storyActive=self.isActive;syncGuideVisibility()}}});
+      window.addEventListener('load',()=>ScrollTrigger.refresh(),{once:true});
+      if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>ScrollTrigger.refresh());
+    }else if(!reduceMotion){
+      story.style.height=`${mobileDevice?650:900}svh`;stage.style.position='sticky';stage.style.top='0';
+      const readScroll=()=>{const rect=story.getBoundingClientRect(),total=story.offsetHeight-innerHeight;targetProgress=THREE.MathUtils.clamp(-rect.top/Math.max(1,total),0,1);storyActive=rect.bottom>0&&rect.top<innerHeight;if(targetProgress>.004)explorationStarted=true;syncGuideVisibility()};
+      window.addEventListener('scroll',readScroll,{passive:true});readScroll();
+    }
+    window.addEventListener('resize',()=>{if(reduceMotion)requestAnimationFrame(frame)});
+    if(reduceMotion){requestAnimationFrame(frame)}else if(gsap){gsap.ticker.add(frame)}else{const renderLoop=()=>{frame();requestAnimationFrame(renderLoop)};requestAnimationFrame(renderLoop)}  </script>
+</body>
+</html>
